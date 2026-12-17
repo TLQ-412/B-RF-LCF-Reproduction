@@ -1,5 +1,22 @@
 # B-RF-LCF | Spatial prediction for 49 New Zealand plant species
 
+**[Download Data S1 · Full reproduction package (ZIP, 298 MB)](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip)** · [Release notes and SHA-256](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.0)
+
+Extract the ZIP and open [START_HERE.md](START_HERE.md). On Windows, run `Review.cmd` for the CPU checks or `Quick_Review.cmd` for representative GPU training. The WorldClim workflows download 10.4 GB of climate grids separately from the provider.
+
+<details>
+<summary>Verify the download or use an alternative</summary>
+
+The file `SData1_Review_Data_and_Code.zip` contains 625 files (298,018,706 bytes). Its SHA-256 checksum is
+
+```text
+736d0b5eaf395336c0792ed1ed27123bc5b76cef5a7de45fc881710f4a76b330
+```
+
+If the download stops, retry the [release attachment](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip) or use **Code → Download ZIP** for the current branch. GitHub generates the branch ZIP separately, so its archive checksum differs. Each package includes a `checksums.csv` file for checking the extracted files.
+
+</details>
+
 We compared a random forest (RF) with a model that combines its predictions with those of a neural network (B-RF-LCF). Each model ranks herbarium records against sampled background locations in spatially held-out areas. Scores measure relative environmental suitability under this sampling design.
 
 [Example predictions](Data_S1/example_fold/point_to_prediction.csv) · [Data guide](Data_S1/START_HERE.md) · [Supplementary tables](tables/TABLE_INDEX.csv) · [Licenses and attribution](LICENSES.md)
@@ -9,13 +26,13 @@ We compared a random forest (RF) with a model that combines its predictions with
 * [Supplementary Information (PDF)](supplementary/Supplementary_Information.pdf) includes the species register, metric definitions, Figure S1 and a worked example.
 * [Table index](tables/TABLE_INDEX.csv) · [Tables S1–S23 as individual CSV files](tables/) · [All 23 tables and the index (ZIP)](supplementary/Supplementary_Tables_S1-S23.zip)
 * [Figure S1 (PDF)](Data_S1/maps/Figure_S1.pdf) · [Mapped predictions (GeoTIFF)](Data_S1/maps/paired_suitability_WGS84.tif)
-* **Data S1** comprises the data, code and documentation in this repository. Use **Code → Download ZIP** to obtain the complete package. Start with [START_HERE.md](START_HERE.md).
+* **Data S1** comprises the data, code and documentation in this repository. The [version 1.0.0 release](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.0) preserves the study package.
 
 The data needed to reproduce the analyses are available free of charge for academic use. This repository provides the study records, survey inputs, CHELSA values, spatial folds and predictions. The software retrieves WorldClim grids directly from the provider and creates the full input table on your computer. See [data use and attribution](LICENSES.md) before sharing or adapting the data.
 
 ## Quick training check for peer review
 
-Download **Code → Download ZIP** and extract the entire folder. Leave the numbered archives inside `inputs/` intact. All commands below run from the folder containing `rapid.py`. The programs retrieve the climate grids from WorldClim and build the input tables on your computer. No login is needed to run the extracted files.
+Extract the entire Data S1 package before running the checks. Leave the numbered archives inside `inputs/` intact. All commands below run from the folder containing `rapid.py`. The programs retrieve the climate grids from WorldClim and build the input tables on your computer. No login is needed to run the extracted files.
 
 On Windows, extract the package to a short path and double-click **Quick_Review.cmd**. The equivalent command is `python rapid.py --open`. Use 64-bit Python 3.11 and an NVIDIA GPU compatible with CUDA 11.8. The first launch installs packages, acquires the WorldClim grids and verifies the reconstructed inputs. Use `--bio-dir "PATH_TO_BIO"` to reuse a local copy. The CPU command `python rapid.py --prepare-only` checks input reconstruction and all sensitivity partitions without neural training.
 
