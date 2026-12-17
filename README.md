@@ -5,7 +5,7 @@
 Extract the ZIP and open [START_HERE.md](START_HERE.md). On Windows, run `Review.cmd` for the CPU checks or `Quick_Review.cmd` for representative GPU training. The WorldClim workflows download 10.4 GB of climate grids separately from the provider.
 
 <details>
-<summary>Verify the download or use an alternative</summary>
+<summary>Resume an interrupted download or verify the ZIP</summary>
 
 The file `SData1_Review_Data_and_Code.zip` contains 625 files (298,018,706 bytes). Its SHA-256 checksum is
 
@@ -13,7 +13,15 @@ The file `SData1_Review_Data_and_Code.zip` contains 625 files (298,018,706 bytes
 736d0b5eaf395336c0792ed1ed27123bc5b76cef5a7de45fc881710f4a76b330
 ```
 
-If the download stops, retry the [release attachment](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip) or use **Code → Download ZIP** for the current branch. GitHub generates the branch ZIP separately, so its archive checksum differs. Each package includes a `checksums.csv` file for checking the extracted files.
+For a resumable download, open a terminal in a writable folder and run the command below. If it stops, run the same command again in the same folder. It continues from the bytes already saved by curl. Use a fresh folder if it contains a different file with the same name.
+
+```powershell
+curl.exe -fL -C - -o SData1_Review_Data_and_Code.zip "https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip"
+```
+
+On Linux or macOS, use `curl` in place of `curl.exe`. To check the completed file on Windows, run `Get-FileHash .\SData1_Review_Data_and_Code.zip -Algorithm SHA256` in PowerShell and compare the result with the value above.
+
+**Code → Download ZIP** downloads the current branch. GitHub generates that ZIP separately, so its archive checksum differs. Each package includes a `checksums.csv` file for checking the extracted files.
 
 </details>
 
