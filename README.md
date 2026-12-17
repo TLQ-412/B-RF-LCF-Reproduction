@@ -1,11 +1,23 @@
 # B-RF-LCF | Spatial prediction for 49 New Zealand plant species
 
-**[Download Data S1 · Full reproduction package (ZIP, 298 MB)](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip)** · [Release notes and SHA-256](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.0)
+## [Windows · Download, verify and extract Data S1 in one click](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/Download_Data_S1.cmd)
 
-Extract the ZIP and open [START_HERE.md](START_HERE.md). On Windows, run `Review.cmd` for the CPU checks or `Quick_Review.cmd` for representative GPU training. The WorldClim workflows download 10.4 GB of climate grids separately from the provider.
+Save [Download_Data_S1.cmd](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/Download_Data_S1.cmd) in a short, writable folder and double-click it. The script downloads the **298 MB** release, automatically retries interrupted transfers, verifies the ZIP, then extracts and checks all 625 files in `Data_S1_v1.0.0\B-RF-LCF` beside the script. Open `START_HERE.md` there.
+
+**[Direct ZIP for all platforms](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip)** · [View the Windows script](Download_Data_S1.cmd) · [Release notes](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.0)
+
+The downloader uses Windows PowerShell and the built-in `curl.exe`. It needs about 1 GB of free space. If the connection stays offline or you close the window, run the same script in the same folder to continue. Downloading Data S1 does not install software or run any models.
+
+For the direct ZIP, extract it before use. Run `Review.cmd` for CPU checks or `Quick_Review.cmd` for representative GPU training on Windows. The WorldClim workflows download 10.4 GB of climate grids separately from the provider.
 
 <details>
-<summary>Resume an interrupted download or verify the ZIP</summary>
+<summary>Verify the download or resume from a terminal</summary>
+
+SHA-256 of `Download_Data_S1.cmd`
+
+```text
+70c3524833d4fa64ab3bb2dff8b391131c0df36912fd94ab2f0ebe1852453bdf
+```
 
 The file `SData1_Review_Data_and_Code.zip` contains 625 files (298,018,706 bytes). Its SHA-256 checksum is
 
