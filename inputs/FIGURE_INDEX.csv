@@ -1,0 +1,12 @@
+﻿Figure,Internal_Source_ID,Caption
+1,1,Pearson correlations among the 19 bioclimatic predictors.
+2,2,"Spatial cross-validation for Asplenium hookerianum. Panel (a) shows the five outer folds, numbered 0–4 as in the sample records. Panel (b) shows the steps for one rotation of B-RF-LCF. RF denotes random forest."
+3,3,"B-RF-LCF architecture. Training-only RF out-of-fold predictions provide detached guidance for the auxiliary fusion loss. RF, Random Forest; NN, neural network; QK, query–key; EMA, exponential moving average; OOF, out-of-fold; MaxTSS, threshold maximizing the true skill statistic."
+4,4,"Model performance across 49 species. Points show species-level macro means; error bars indicate pointwise 95% species-bootstrap confidence intervals from 5,000 resamples."
+5,5,Species-level performance differences between B-RF-LCF and RF. Species are ordered separately by the difference in each metric.
+6,13,"Component ablation for B-RF-LCF. Points show means across 49 species. The variants omit feature screening, convolution or the Transformer, or replace focal loss and its score mapping with the binary cross-entropy specification (Supplementary Tables S3 and S7)."
+7,6,"Sensitivity to spatial block size, presence-to-background ratio, and partition seed. Points show species means and error bars indicate pointwise 95% bootstrap confidence intervals."
+8,7,Presence–background reliability curves. The horizontal axis shows the mean suitability score and the vertical axis shows the fraction of sampled rows labeled as presences in each bin. The dashed line indicates agreement with the sampled label fraction.
+9,8,"Environmental importance for Asplenium hookerianum. (a) Full-model permutation importance, expressed as mean AP decrease; black error bars denote ±1 sample standard deviation across 20 random permutations. (b) Mean absolute KernelSHAP values for the mapped neural branch, using 40 background and 60 explanation samples with 256 coalitions. The ten highest-ranked predictors are shown in each panel."
+10,9,Marginal response curves for Asplenium hookerianum. Each predictor varies across its observed range while the remaining predictors are fixed at their medians. Native raster units are retained.
+11,10,Predicted suitability for Asplenium hookerianum and the B-RF-LCF-minus-RF difference. Models are fitted using all available data for spatial projection.
