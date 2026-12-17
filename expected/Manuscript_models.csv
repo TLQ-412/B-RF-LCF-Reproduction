@@ -1,0 +1,11 @@
+Model,Specification
+B-RF-LCF,Balanced RF and neural fusion
+RF,500 trees; all 19 predictors
+L-Conformer,Standalone convolutional Transformer
+GAM,Five-knot cubic additive splines; L2 logistic regression
+Lasso,L1-penalized logistic regression
+MaxEnt,Maximum entropy classifier
+XGBoost,Gradient-boosted trees
+BRT,Boosted regression trees
+EWE,"Equal-weighted RF, GAM, and L-Conformer"
+OWE,"OOF-selected RF, GAM, and L-Conformer weights"

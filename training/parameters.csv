@@ -1,0 +1,981 @@
+Species,Outer_Fold,Model,Parameters_JSON
+Carex lectissima,0,BRT,"{""learning_rate"": 0.10710726211758101, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.9421069958310762}"
+Carex lectissima,0,Lasso,{}
+Carex lectissima,0,MaxEnt,{}
+Carex lectissima,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Carex lectissima,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Carex lectissima,1,Lasso,{}
+Carex lectissima,1,MaxEnt,{}
+Carex lectissima,1,XGBoost,"{""colsample_bytree"": 0.6249899785358427, ""learning_rate"": 0.13002345092269463, ""max_depth"": 3, ""min_child_weight"": 0.7665586383797307, ""n_estimators"": 300, ""subsample"": 0.8106638824921318}"
+Carex lectissima,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Carex lectissima,2,Lasso,{}
+Carex lectissima,2,MaxEnt,{}
+Carex lectissima,2,XGBoost,"{""colsample_bytree"": 0.750487090569798, ""learning_rate"": 0.047688276459343565, ""max_depth"": 8, ""min_child_weight"": 1.3076310912259854, ""n_estimators"": 500, ""subsample"": 0.7730138450356747}"
+Carex lectissima,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Carex lectissima,3,Lasso,{}
+Carex lectissima,3,MaxEnt,{}
+Carex lectissima,3,XGBoost,"{""colsample_bytree"": 0.7063956257906333, ""learning_rate"": 0.10268460260874368, ""max_depth"": 7, ""min_child_weight"": 0.7995079718309758, ""n_estimators"": 500, ""subsample"": 0.9583029208803763}"
+Carex lectissima,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Carex lectissima,4,Lasso,{}
+Carex lectissima,4,MaxEnt,{}
+Carex lectissima,4,XGBoost,"{""colsample_bytree"": 0.8684147303768635, ""learning_rate"": 0.10432208401673869, ""max_depth"": 8, ""min_child_weight"": 1.6908606015280339, ""n_estimators"": 800, ""subsample"": 0.8742624619508701}"
+Carex penalpina,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Carex penalpina,0,Lasso,{}
+Carex penalpina,0,MaxEnt,{}
+Carex penalpina,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Carex penalpina,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Carex penalpina,1,Lasso,{}
+Carex penalpina,1,MaxEnt,{}
+Carex penalpina,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Carex penalpina,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Carex penalpina,2,Lasso,{}
+Carex penalpina,2,MaxEnt,{}
+Carex penalpina,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carex penalpina,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Carex penalpina,3,Lasso,{}
+Carex penalpina,3,MaxEnt,{}
+Carex penalpina,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Carex penalpina,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Carex penalpina,4,Lasso,{}
+Carex penalpina,4,MaxEnt,{}
+Carex penalpina,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Carex uncinata,0,BRT,"{""learning_rate"": 0.10710726211758101, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.9421069958310762}"
+Carex uncinata,0,Lasso,{}
+Carex uncinata,0,MaxEnt,{}
+Carex uncinata,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Carex uncinata,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Carex uncinata,1,Lasso,{}
+Carex uncinata,1,MaxEnt,{}
+Carex uncinata,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Carex uncinata,2,BRT,"{""learning_rate"": 0.0352243866602414, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8952697567483674}"
+Carex uncinata,2,Lasso,{}
+Carex uncinata,2,MaxEnt,{}
+Carex uncinata,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carex uncinata,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Carex uncinata,3,Lasso,{}
+Carex uncinata,3,MaxEnt,{}
+Carex uncinata,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Carex uncinata,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Carex uncinata,4,Lasso,{}
+Carex uncinata,4,MaxEnt,{}
+Carex uncinata,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Carex zotovii,0,BRT,"{""learning_rate"": 0.07309183210813094, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.902987720014651}"
+Carex zotovii,0,Lasso,{}
+Carex zotovii,0,MaxEnt,{}
+Carex zotovii,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Carex zotovii,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Carex zotovii,1,Lasso,{}
+Carex zotovii,1,MaxEnt,{}
+Carex zotovii,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Carex zotovii,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Carex zotovii,2,Lasso,{}
+Carex zotovii,2,MaxEnt,{}
+Carex zotovii,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carex zotovii,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Carex zotovii,3,Lasso,{}
+Carex zotovii,3,MaxEnt,{}
+Carex zotovii,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Carex zotovii,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Carex zotovii,4,Lasso,{}
+Carex zotovii,4,MaxEnt,{}
+Carex zotovii,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Carmichaelia australis,0,BRT,"{""learning_rate"": 0.07309183210813094, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.902987720014651}"
+Carmichaelia australis,0,Lasso,{}
+Carmichaelia australis,0,MaxEnt,{}
+Carmichaelia australis,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Carmichaelia australis,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Carmichaelia australis,1,Lasso,{}
+Carmichaelia australis,1,MaxEnt,{}
+Carmichaelia australis,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Carmichaelia australis,2,BRT,"{""learning_rate"": 0.0352243866602414, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8952697567483674}"
+Carmichaelia australis,2,Lasso,{}
+Carmichaelia australis,2,MaxEnt,{}
+Carmichaelia australis,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carmichaelia australis,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Carmichaelia australis,3,Lasso,{}
+Carmichaelia australis,3,MaxEnt,{}
+Carmichaelia australis,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Carmichaelia australis,4,BRT,"{""learning_rate"": 0.08938045503274801, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8809147566155939}"
+Carmichaelia australis,4,Lasso,{}
+Carmichaelia australis,4,MaxEnt,{}
+Carmichaelia australis,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Celmisia gracilenta,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Celmisia gracilenta,0,Lasso,{}
+Celmisia gracilenta,0,MaxEnt,{}
+Celmisia gracilenta,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Celmisia gracilenta,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Celmisia gracilenta,1,Lasso,{}
+Celmisia gracilenta,1,MaxEnt,{}
+Celmisia gracilenta,1,XGBoost,"{""colsample_bytree"": 0.9428564156422453, ""learning_rate"": 0.1345972078734522, ""max_depth"": 2, ""min_child_weight"": 6.597392562428355, ""n_estimators"": 300, ""subsample"": 0.6214750346683838}"
+Celmisia gracilenta,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Celmisia gracilenta,2,Lasso,{}
+Celmisia gracilenta,2,MaxEnt,{}
+Celmisia gracilenta,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Celmisia gracilenta,3,BRT,"{""learning_rate"": 0.08931473537365806, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6817448318267579}"
+Celmisia gracilenta,3,Lasso,{}
+Celmisia gracilenta,3,MaxEnt,{}
+Celmisia gracilenta,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Celmisia gracilenta,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Celmisia gracilenta,4,Lasso,{}
+Celmisia gracilenta,4,MaxEnt,{}
+Celmisia gracilenta,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Coprosma dumosa,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Coprosma dumosa,0,Lasso,{}
+Coprosma dumosa,0,MaxEnt,{}
+Coprosma dumosa,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Coprosma dumosa,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Coprosma dumosa,1,Lasso,{}
+Coprosma dumosa,1,MaxEnt,{}
+Coprosma dumosa,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Coprosma dumosa,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Coprosma dumosa,2,Lasso,{}
+Coprosma dumosa,2,MaxEnt,{}
+Coprosma dumosa,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Coprosma dumosa,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Coprosma dumosa,3,Lasso,{}
+Coprosma dumosa,3,MaxEnt,{}
+Coprosma dumosa,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Coprosma dumosa,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Coprosma dumosa,4,Lasso,{}
+Coprosma dumosa,4,MaxEnt,{}
+Coprosma dumosa,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Dracophyllum rosmarinifolium,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Dracophyllum rosmarinifolium,0,Lasso,{}
+Dracophyllum rosmarinifolium,0,MaxEnt,{}
+Dracophyllum rosmarinifolium,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Dracophyllum rosmarinifolium,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Dracophyllum rosmarinifolium,1,Lasso,{}
+Dracophyllum rosmarinifolium,1,MaxEnt,{}
+Dracophyllum rosmarinifolium,1,XGBoost,"{""colsample_bytree"": 0.7322169212861113, ""learning_rate"": 0.08630382220277526, ""max_depth"": 6, ""min_child_weight"": 0.5479638661283256, ""n_estimators"": 300, ""subsample"": 0.6145076530157262}"
+Dracophyllum rosmarinifolium,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Dracophyllum rosmarinifolium,2,Lasso,{}
+Dracophyllum rosmarinifolium,2,MaxEnt,{}
+Dracophyllum rosmarinifolium,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Dracophyllum rosmarinifolium,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Dracophyllum rosmarinifolium,3,Lasso,{}
+Dracophyllum rosmarinifolium,3,MaxEnt,{}
+Dracophyllum rosmarinifolium,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Dracophyllum rosmarinifolium,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Dracophyllum rosmarinifolium,4,Lasso,{}
+Dracophyllum rosmarinifolium,4,MaxEnt,{}
+Dracophyllum rosmarinifolium,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Festuca rubra,0,BRT,"{""learning_rate"": 0.019128933318131994, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.7541842398172579}"
+Festuca rubra,0,Lasso,{}
+Festuca rubra,0,MaxEnt,{}
+Festuca rubra,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Festuca rubra,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Festuca rubra,1,Lasso,{}
+Festuca rubra,1,MaxEnt,{}
+Festuca rubra,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Festuca rubra,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Festuca rubra,2,Lasso,{}
+Festuca rubra,2,MaxEnt,{}
+Festuca rubra,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Festuca rubra,3,BRT,"{""learning_rate"": 0.010195776360768216, ""max_depth"": 5, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8165366725466403}"
+Festuca rubra,3,Lasso,{}
+Festuca rubra,3,MaxEnt,{}
+Festuca rubra,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Festuca rubra,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Festuca rubra,4,Lasso,{}
+Festuca rubra,4,MaxEnt,{}
+Festuca rubra,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Fuscospora cliffortioides,0,BRT,"{""learning_rate"": 0.030691857405764487, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.8398405220128987}"
+Fuscospora cliffortioides,0,Lasso,{}
+Fuscospora cliffortioides,0,MaxEnt,{}
+Fuscospora cliffortioides,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Fuscospora cliffortioides,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Fuscospora cliffortioides,1,Lasso,{}
+Fuscospora cliffortioides,1,MaxEnt,{}
+Fuscospora cliffortioides,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Fuscospora cliffortioides,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Fuscospora cliffortioides,2,Lasso,{}
+Fuscospora cliffortioides,2,MaxEnt,{}
+Fuscospora cliffortioides,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Fuscospora cliffortioides,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Fuscospora cliffortioides,3,Lasso,{}
+Fuscospora cliffortioides,3,MaxEnt,{}
+Fuscospora cliffortioides,3,XGBoost,"{""colsample_bytree"": 0.9906765237086511, ""learning_rate"": 0.035207486183311425, ""max_depth"": 5, ""min_child_weight"": 0.6925078452984019, ""n_estimators"": 800, ""subsample"": 0.8644435730482127}"
+Fuscospora cliffortioides,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Fuscospora cliffortioides,4,Lasso,{}
+Fuscospora cliffortioides,4,MaxEnt,{}
+Fuscospora cliffortioides,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Gentianella bellidifolia,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Gentianella bellidifolia,0,Lasso,{}
+Gentianella bellidifolia,0,MaxEnt,{}
+Gentianella bellidifolia,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Gentianella bellidifolia,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Gentianella bellidifolia,1,Lasso,{}
+Gentianella bellidifolia,1,MaxEnt,{}
+Gentianella bellidifolia,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Gentianella bellidifolia,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Gentianella bellidifolia,2,Lasso,{}
+Gentianella bellidifolia,2,MaxEnt,{}
+Gentianella bellidifolia,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Gentianella bellidifolia,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Gentianella bellidifolia,3,Lasso,{}
+Gentianella bellidifolia,3,MaxEnt,{}
+Gentianella bellidifolia,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Gentianella bellidifolia,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Gentianella bellidifolia,4,Lasso,{}
+Gentianella bellidifolia,4,MaxEnt,{}
+Gentianella bellidifolia,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Huperzia australiana,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Huperzia australiana,0,Lasso,{}
+Huperzia australiana,0,MaxEnt,{}
+Huperzia australiana,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Huperzia australiana,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Huperzia australiana,1,Lasso,{}
+Huperzia australiana,1,MaxEnt,{}
+Huperzia australiana,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Huperzia australiana,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Huperzia australiana,2,Lasso,{}
+Huperzia australiana,2,MaxEnt,{}
+Huperzia australiana,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Huperzia australiana,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Huperzia australiana,3,Lasso,{}
+Huperzia australiana,3,MaxEnt,{}
+Huperzia australiana,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Huperzia australiana,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Huperzia australiana,4,Lasso,{}
+Huperzia australiana,4,MaxEnt,{}
+Huperzia australiana,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Aciphylla aurea,0,BRT,"{""learning_rate"": 0.019128933318131994, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.7541842398172579}"
+Aciphylla aurea,0,Lasso,{}
+Aciphylla aurea,0,MaxEnt,{}
+Aciphylla aurea,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Aciphylla aurea,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Aciphylla aurea,1,Lasso,{}
+Aciphylla aurea,1,MaxEnt,{}
+Aciphylla aurea,1,XGBoost,"{""colsample_bytree"": 0.6735391024698414, ""learning_rate"": 0.07151922491858632, ""max_depth"": 7, ""min_child_weight"": 6.5723298314011664, ""n_estimators"": 500, ""subsample"": 0.6251705558379531}"
+Aciphylla aurea,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Aciphylla aurea,2,Lasso,{}
+Aciphylla aurea,2,MaxEnt,{}
+Aciphylla aurea,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Aciphylla aurea,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Aciphylla aurea,3,Lasso,{}
+Aciphylla aurea,3,MaxEnt,{}
+Aciphylla aurea,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Aciphylla aurea,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Aciphylla aurea,4,Lasso,{}
+Aciphylla aurea,4,MaxEnt,{}
+Aciphylla aurea,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Agrostis capillaris,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Agrostis capillaris,0,Lasso,{}
+Agrostis capillaris,0,MaxEnt,{}
+Agrostis capillaris,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Agrostis capillaris,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Agrostis capillaris,1,Lasso,{}
+Agrostis capillaris,1,MaxEnt,{}
+Agrostis capillaris,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Agrostis capillaris,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Agrostis capillaris,2,Lasso,{}
+Agrostis capillaris,2,MaxEnt,{}
+Agrostis capillaris,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Agrostis capillaris,3,BRT,"{""learning_rate"": 0.018538519097111003, ""max_depth"": 5, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6626742795364493}"
+Agrostis capillaris,3,Lasso,{}
+Agrostis capillaris,3,MaxEnt,{}
+Agrostis capillaris,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Agrostis capillaris,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Agrostis capillaris,4,Lasso,{}
+Agrostis capillaris,4,MaxEnt,{}
+Agrostis capillaris,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Anaphalioides bellidioides,0,BRT,"{""learning_rate"": 0.030691857405764487, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.8398405220128987}"
+Anaphalioides bellidioides,0,Lasso,{}
+Anaphalioides bellidioides,0,MaxEnt,{}
+Anaphalioides bellidioides,0,XGBoost,"{""colsample_bytree"": 0.7729154208697534, ""learning_rate"": 0.09529329674830204, ""max_depth"": 3, ""min_child_weight"": 0.7320346029312591, ""n_estimators"": 300, ""subsample"": 0.9085756429127041}"
+Anaphalioides bellidioides,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Anaphalioides bellidioides,1,Lasso,{}
+Anaphalioides bellidioides,1,MaxEnt,{}
+Anaphalioides bellidioides,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Anaphalioides bellidioides,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Anaphalioides bellidioides,2,Lasso,{}
+Anaphalioides bellidioides,2,MaxEnt,{}
+Anaphalioides bellidioides,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Anaphalioides bellidioides,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Anaphalioides bellidioides,3,Lasso,{}
+Anaphalioides bellidioides,3,MaxEnt,{}
+Anaphalioides bellidioides,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Anaphalioides bellidioides,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Anaphalioides bellidioides,4,Lasso,{}
+Anaphalioides bellidioides,4,MaxEnt,{}
+Anaphalioides bellidioides,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Anthosachne solandri,0,BRT,"{""learning_rate"": 0.019128933318131994, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.7541842398172579}"
+Anthosachne solandri,0,Lasso,{}
+Anthosachne solandri,0,MaxEnt,{}
+Anthosachne solandri,0,XGBoost,"{""colsample_bytree"": 0.7205710199569615, ""learning_rate"": 0.07777732865750336, ""max_depth"": 8, ""min_child_weight"": 6.933262753106309, ""n_estimators"": 300, ""subsample"": 0.942206133522314}"
+Anthosachne solandri,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Anthosachne solandri,1,Lasso,{}
+Anthosachne solandri,1,MaxEnt,{}
+Anthosachne solandri,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Anthosachne solandri,2,BRT,"{""learning_rate"": 0.047688276459343565, ""max_depth"": 5, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8443480905719768}"
+Anthosachne solandri,2,Lasso,{}
+Anthosachne solandri,2,MaxEnt,{}
+Anthosachne solandri,2,XGBoost,"{""colsample_bytree"": 0.7203816948566781, ""learning_rate"": 0.06958549305380275, ""max_depth"": 7, ""min_child_weight"": 0.6078617167978857, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Anthosachne solandri,3,BRT,"{""learning_rate"": 0.018538519097111003, ""max_depth"": 5, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6626742795364493}"
+Anthosachne solandri,3,Lasso,{}
+Anthosachne solandri,3,MaxEnt,{}
+Anthosachne solandri,3,XGBoost,"{""colsample_bytree"": 0.8713200853191412, ""learning_rate"": 0.03496618895323412, ""max_depth"": 6, ""min_child_weight"": 6.400880336942226, ""n_estimators"": 300, ""subsample"": 0.7944798851640937}"
+Anthosachne solandri,4,BRT,"{""learning_rate"": 0.04419166572449778, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8198272389386986}"
+Anthosachne solandri,4,Lasso,{}
+Anthosachne solandri,4,MaxEnt,{}
+Anthosachne solandri,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Asplenium hookerianum,0,BRT,"{""learning_rate"": 0.019128933318131994, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.7541842398172579}"
+Asplenium hookerianum,0,Lasso,{}
+Asplenium hookerianum,0,MaxEnt,{}
+Asplenium hookerianum,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Asplenium hookerianum,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Asplenium hookerianum,1,Lasso,{}
+Asplenium hookerianum,1,MaxEnt,{}
+Asplenium hookerianum,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Asplenium hookerianum,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Asplenium hookerianum,2,Lasso,{}
+Asplenium hookerianum,2,MaxEnt,{}
+Asplenium hookerianum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Asplenium hookerianum,3,BRT,"{""learning_rate"": 0.14620034081776237, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6512338619350092}"
+Asplenium hookerianum,3,Lasso,{}
+Asplenium hookerianum,3,MaxEnt,{}
+Asplenium hookerianum,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Asplenium hookerianum,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Asplenium hookerianum,4,Lasso,{}
+Asplenium hookerianum,4,MaxEnt,{}
+Asplenium hookerianum,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Astelia nervosa,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Astelia nervosa,0,Lasso,{}
+Astelia nervosa,0,MaxEnt,{}
+Astelia nervosa,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Astelia nervosa,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Astelia nervosa,1,Lasso,{}
+Astelia nervosa,1,MaxEnt,{}
+Astelia nervosa,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Astelia nervosa,2,BRT,"{""learning_rate"": 0.023904985801006324, ""max_depth"": 5, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.9436471928969925}"
+Astelia nervosa,2,Lasso,{}
+Astelia nervosa,2,MaxEnt,{}
+Astelia nervosa,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Astelia nervosa,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Astelia nervosa,3,Lasso,{}
+Astelia nervosa,3,MaxEnt,{}
+Astelia nervosa,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Astelia nervosa,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Astelia nervosa,4,Lasso,{}
+Astelia nervosa,4,MaxEnt,{}
+Astelia nervosa,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Blechnum procerum,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Blechnum procerum,0,Lasso,{}
+Blechnum procerum,0,MaxEnt,{}
+Blechnum procerum,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Blechnum procerum,1,BRT,"{""learning_rate"": 0.08896055427252011, ""max_depth"": 4, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7053809786814719}"
+Blechnum procerum,1,Lasso,{}
+Blechnum procerum,1,MaxEnt,{}
+Blechnum procerum,1,XGBoost,"{""colsample_bytree"": 0.9775324059483719, ""learning_rate"": 0.04396585571803042, ""max_depth"": 2, ""min_child_weight"": 2.2699167186148657, ""n_estimators"": 500, ""subsample"": 0.9027962255758948}"
+Blechnum procerum,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Blechnum procerum,2,Lasso,{}
+Blechnum procerum,2,MaxEnt,{}
+Blechnum procerum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Blechnum procerum,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Blechnum procerum,3,Lasso,{}
+Blechnum procerum,3,MaxEnt,{}
+Blechnum procerum,3,XGBoost,"{""colsample_bytree"": 0.6297110722133631, ""learning_rate"": 0.08936878926760283, ""max_depth"": 7, ""min_child_weight"": 0.584682090772627, ""n_estimators"": 300, ""subsample"": 0.8421378165005857}"
+Blechnum procerum,4,BRT,"{""learning_rate"": 0.08938045503274801, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8809147566155939}"
+Blechnum procerum,4,Lasso,{}
+Blechnum procerum,4,MaxEnt,{}
+Blechnum procerum,4,XGBoost,"{""colsample_bytree"": 0.7979943793315392, ""learning_rate"": 0.0698262632819791, ""max_depth"": 8, ""min_child_weight"": 2.8588466150970144, ""n_estimators"": 300, ""subsample"": 0.8194864954033982}"
+Brachyglottis lagopus,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Brachyglottis lagopus,0,Lasso,{}
+Brachyglottis lagopus,0,MaxEnt,{}
+Brachyglottis lagopus,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Brachyglottis lagopus,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Brachyglottis lagopus,1,Lasso,{}
+Brachyglottis lagopus,1,MaxEnt,{}
+Brachyglottis lagopus,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Brachyglottis lagopus,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Brachyglottis lagopus,2,Lasso,{}
+Brachyglottis lagopus,2,MaxEnt,{}
+Brachyglottis lagopus,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Brachyglottis lagopus,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Brachyglottis lagopus,3,Lasso,{}
+Brachyglottis lagopus,3,MaxEnt,{}
+Brachyglottis lagopus,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Brachyglottis lagopus,4,BRT,"{""learning_rate"": 0.08938045503274801, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8809147566155939}"
+Brachyglottis lagopus,4,Lasso,{}
+Brachyglottis lagopus,4,MaxEnt,{}
+Brachyglottis lagopus,4,XGBoost,"{""colsample_bytree"": 0.9165094127308604, ""learning_rate"": 0.02321682003059899, ""max_depth"": 3, ""min_child_weight"": 6.019319893284881, ""n_estimators"": 800, ""subsample"": 0.7110152094580982}"
+Cardamine corymbosa,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Cardamine corymbosa,0,Lasso,{}
+Cardamine corymbosa,0,MaxEnt,{}
+Cardamine corymbosa,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Cardamine corymbosa,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Cardamine corymbosa,1,Lasso,{}
+Cardamine corymbosa,1,MaxEnt,{}
+Cardamine corymbosa,1,XGBoost,"{""colsample_bytree"": 0.6735391024698414, ""learning_rate"": 0.07151922491858632, ""max_depth"": 7, ""min_child_weight"": 6.5723298314011664, ""n_estimators"": 500, ""subsample"": 0.6251705558379531}"
+Cardamine corymbosa,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Cardamine corymbosa,2,Lasso,{}
+Cardamine corymbosa,2,MaxEnt,{}
+Cardamine corymbosa,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Cardamine corymbosa,3,BRT,"{""learning_rate"": 0.010195776360768216, ""max_depth"": 5, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8165366725466403}"
+Cardamine corymbosa,3,Lasso,{}
+Cardamine corymbosa,3,MaxEnt,{}
+Cardamine corymbosa,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Cardamine corymbosa,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Cardamine corymbosa,4,Lasso,{}
+Cardamine corymbosa,4,MaxEnt,{}
+Cardamine corymbosa,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Cardamine forsteri,0,BRT,"{""learning_rate"": 0.09529329674830204, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.7541128923539743}"
+Cardamine forsteri,0,Lasso,{}
+Cardamine forsteri,0,MaxEnt,{}
+Cardamine forsteri,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Cardamine forsteri,1,BRT,"{""learning_rate"": 0.08896055427252011, ""max_depth"": 4, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7053809786814719}"
+Cardamine forsteri,1,Lasso,{}
+Cardamine forsteri,1,MaxEnt,{}
+Cardamine forsteri,1,XGBoost,"{""colsample_bytree"": 0.7322169212861113, ""learning_rate"": 0.08630382220277526, ""max_depth"": 6, ""min_child_weight"": 0.5479638661283256, ""n_estimators"": 300, ""subsample"": 0.6145076530157262}"
+Cardamine forsteri,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Cardamine forsteri,2,Lasso,{}
+Cardamine forsteri,2,MaxEnt,{}
+Cardamine forsteri,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Cardamine forsteri,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Cardamine forsteri,3,Lasso,{}
+Cardamine forsteri,3,MaxEnt,{}
+Cardamine forsteri,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Cardamine forsteri,4,BRT,"{""learning_rate"": 0.04419166572449778, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8198272389386986}"
+Cardamine forsteri,4,Lasso,{}
+Cardamine forsteri,4,MaxEnt,{}
+Cardamine forsteri,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Carex edura,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Carex edura,0,Lasso,{}
+Carex edura,0,MaxEnt,{}
+Carex edura,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Carex edura,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Carex edura,1,Lasso,{}
+Carex edura,1,MaxEnt,{}
+Carex edura,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Carex edura,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Carex edura,2,Lasso,{}
+Carex edura,2,MaxEnt,{}
+Carex edura,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carex edura,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Carex edura,3,Lasso,{}
+Carex edura,3,MaxEnt,{}
+Carex edura,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Carex edura,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Carex edura,4,Lasso,{}
+Carex edura,4,MaxEnt,{}
+Carex edura,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Carex horizontalis,0,BRT,"{""learning_rate"": 0.10710726211758101, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.9421069958310762}"
+Carex horizontalis,0,Lasso,{}
+Carex horizontalis,0,MaxEnt,{}
+Carex horizontalis,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Carex horizontalis,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Carex horizontalis,1,Lasso,{}
+Carex horizontalis,1,MaxEnt,{}
+Carex horizontalis,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Carex horizontalis,2,BRT,"{""learning_rate"": 0.0352243866602414, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8952697567483674}"
+Carex horizontalis,2,Lasso,{}
+Carex horizontalis,2,MaxEnt,{}
+Carex horizontalis,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carex horizontalis,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Carex horizontalis,3,Lasso,{}
+Carex horizontalis,3,MaxEnt,{}
+Carex horizontalis,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Carex horizontalis,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Carex horizontalis,4,Lasso,{}
+Carex horizontalis,4,MaxEnt,{}
+Carex horizontalis,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Carex imbecilla,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Carex imbecilla,0,Lasso,{}
+Carex imbecilla,0,MaxEnt,{}
+Carex imbecilla,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Carex imbecilla,1,BRT,"{""learning_rate"": 0.0618615459312961, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.9519561164896269}"
+Carex imbecilla,1,Lasso,{}
+Carex imbecilla,1,MaxEnt,{}
+Carex imbecilla,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Carex imbecilla,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Carex imbecilla,2,Lasso,{}
+Carex imbecilla,2,MaxEnt,{}
+Carex imbecilla,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Carex imbecilla,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Carex imbecilla,3,Lasso,{}
+Carex imbecilla,3,MaxEnt,{}
+Carex imbecilla,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Carex imbecilla,4,BRT,"{""learning_rate"": 0.027698000629573307, ""max_depth"": 5, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.7394382624635748}"
+Carex imbecilla,4,Lasso,{}
+Carex imbecilla,4,MaxEnt,{}
+Carex imbecilla,4,XGBoost,"{""colsample_bytree"": 0.9636342468320991, ""learning_rate"": 0.04429372811698086, ""max_depth"": 6, ""min_child_weight"": 3.05603486443822, ""n_estimators"": 500, ""subsample"": 0.8680608286221927}"
+Phyllocladus alpinus,0,BRT,"{""learning_rate"": 0.030691857405764487, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.8398405220128987}"
+Phyllocladus alpinus,0,Lasso,{}
+Phyllocladus alpinus,0,MaxEnt,{}
+Phyllocladus alpinus,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Phyllocladus alpinus,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Phyllocladus alpinus,1,Lasso,{}
+Phyllocladus alpinus,1,MaxEnt,{}
+Phyllocladus alpinus,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Phyllocladus alpinus,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Phyllocladus alpinus,2,Lasso,{}
+Phyllocladus alpinus,2,MaxEnt,{}
+Phyllocladus alpinus,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Phyllocladus alpinus,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Phyllocladus alpinus,3,Lasso,{}
+Phyllocladus alpinus,3,MaxEnt,{}
+Phyllocladus alpinus,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Phyllocladus alpinus,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Phyllocladus alpinus,4,Lasso,{}
+Phyllocladus alpinus,4,MaxEnt,{}
+Phyllocladus alpinus,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Pilosella officinarum,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Pilosella officinarum,0,Lasso,{}
+Pilosella officinarum,0,MaxEnt,{}
+Pilosella officinarum,0,XGBoost,"{""colsample_bytree"": 0.6127834891414902, ""learning_rate"": 0.10103719387351366, ""max_depth"": 7, ""min_child_weight"": 6.889517846797164, ""n_estimators"": 800, ""subsample"": 0.6313420967311051}"
+Pilosella officinarum,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Pilosella officinarum,1,Lasso,{}
+Pilosella officinarum,1,MaxEnt,{}
+Pilosella officinarum,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Pilosella officinarum,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Pilosella officinarum,2,Lasso,{}
+Pilosella officinarum,2,MaxEnt,{}
+Pilosella officinarum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Pilosella officinarum,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Pilosella officinarum,3,Lasso,{}
+Pilosella officinarum,3,MaxEnt,{}
+Pilosella officinarum,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Pilosella officinarum,4,BRT,"{""learning_rate"": 0.08938045503274801, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8809147566155939}"
+Pilosella officinarum,4,Lasso,{}
+Pilosella officinarum,4,MaxEnt,{}
+Pilosella officinarum,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Poa colensoi,0,BRT,"{""learning_rate"": 0.10710726211758101, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.9421069958310762}"
+Poa colensoi,0,Lasso,{}
+Poa colensoi,0,MaxEnt,{}
+Poa colensoi,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Poa colensoi,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Poa colensoi,1,Lasso,{}
+Poa colensoi,1,MaxEnt,{}
+Poa colensoi,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Poa colensoi,2,BRT,"{""learning_rate"": 0.018362334947973562, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7297027798641743}"
+Poa colensoi,2,Lasso,{}
+Poa colensoi,2,MaxEnt,{}
+Poa colensoi,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Poa colensoi,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Poa colensoi,3,Lasso,{}
+Poa colensoi,3,MaxEnt,{}
+Poa colensoi,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Poa colensoi,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Poa colensoi,4,Lasso,{}
+Poa colensoi,4,MaxEnt,{}
+Poa colensoi,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Podocarpus laetus,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Podocarpus laetus,0,Lasso,{}
+Podocarpus laetus,0,MaxEnt,{}
+Podocarpus laetus,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Podocarpus laetus,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Podocarpus laetus,1,Lasso,{}
+Podocarpus laetus,1,MaxEnt,{}
+Podocarpus laetus,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Podocarpus laetus,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Podocarpus laetus,2,Lasso,{}
+Podocarpus laetus,2,MaxEnt,{}
+Podocarpus laetus,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Podocarpus laetus,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Podocarpus laetus,3,Lasso,{}
+Podocarpus laetus,3,MaxEnt,{}
+Podocarpus laetus,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Podocarpus laetus,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Podocarpus laetus,4,Lasso,{}
+Podocarpus laetus,4,MaxEnt,{}
+Podocarpus laetus,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Polystichum vestitum,0,BRT,"{""learning_rate"": 0.07309183210813094, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.902987720014651}"
+Polystichum vestitum,0,Lasso,{}
+Polystichum vestitum,0,MaxEnt,{}
+Polystichum vestitum,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Polystichum vestitum,1,BRT,"{""learning_rate"": 0.0618615459312961, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 200, ""subsample"": 0.9519561164896269}"
+Polystichum vestitum,1,Lasso,{}
+Polystichum vestitum,1,MaxEnt,{}
+Polystichum vestitum,1,XGBoost,"{""colsample_bytree"": 0.9775324059483719, ""learning_rate"": 0.04396585571803042, ""max_depth"": 2, ""min_child_weight"": 2.2699167186148657, ""n_estimators"": 500, ""subsample"": 0.9027962255758948}"
+Polystichum vestitum,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Polystichum vestitum,2,Lasso,{}
+Polystichum vestitum,2,MaxEnt,{}
+Polystichum vestitum,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Polystichum vestitum,3,BRT,"{""learning_rate"": 0.06276867366467574, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8557719069369127}"
+Polystichum vestitum,3,Lasso,{}
+Polystichum vestitum,3,MaxEnt,{}
+Polystichum vestitum,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Polystichum vestitum,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Polystichum vestitum,4,Lasso,{}
+Polystichum vestitum,4,MaxEnt,{}
+Polystichum vestitum,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Pseudognaphalium lanatum,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Pseudognaphalium lanatum,0,Lasso,{}
+Pseudognaphalium lanatum,0,MaxEnt,{}
+Pseudognaphalium lanatum,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Pseudognaphalium lanatum,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Pseudognaphalium lanatum,1,Lasso,{}
+Pseudognaphalium lanatum,1,MaxEnt,{}
+Pseudognaphalium lanatum,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Pseudognaphalium lanatum,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Pseudognaphalium lanatum,2,Lasso,{}
+Pseudognaphalium lanatum,2,MaxEnt,{}
+Pseudognaphalium lanatum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Pseudognaphalium lanatum,3,BRT,"{""learning_rate"": 0.14620034081776237, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6512338619350092}"
+Pseudognaphalium lanatum,3,Lasso,{}
+Pseudognaphalium lanatum,3,MaxEnt,{}
+Pseudognaphalium lanatum,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Pseudognaphalium lanatum,4,BRT,"{""learning_rate"": 0.04419166572449778, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8198272389386986}"
+Pseudognaphalium lanatum,4,Lasso,{}
+Pseudognaphalium lanatum,4,MaxEnt,{}
+Pseudognaphalium lanatum,4,XGBoost,"{""colsample_bytree"": 0.8684147303768635, ""learning_rate"": 0.10432208401673869, ""max_depth"": 8, ""min_child_weight"": 1.6908606015280339, ""n_estimators"": 800, ""subsample"": 0.8742624619508701}"
+Pterophylla racemosa,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Pterophylla racemosa,0,Lasso,{}
+Pterophylla racemosa,0,MaxEnt,{}
+Pterophylla racemosa,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Pterophylla racemosa,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Pterophylla racemosa,1,Lasso,{}
+Pterophylla racemosa,1,MaxEnt,{}
+Pterophylla racemosa,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Pterophylla racemosa,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Pterophylla racemosa,2,Lasso,{}
+Pterophylla racemosa,2,MaxEnt,{}
+Pterophylla racemosa,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Pterophylla racemosa,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Pterophylla racemosa,3,Lasso,{}
+Pterophylla racemosa,3,MaxEnt,{}
+Pterophylla racemosa,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Pterophylla racemosa,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Pterophylla racemosa,4,Lasso,{}
+Pterophylla racemosa,4,MaxEnt,{}
+Pterophylla racemosa,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Rytidosperma gracile,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Rytidosperma gracile,0,Lasso,{}
+Rytidosperma gracile,0,MaxEnt,{}
+Rytidosperma gracile,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Rytidosperma gracile,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Rytidosperma gracile,1,Lasso,{}
+Rytidosperma gracile,1,MaxEnt,{}
+Rytidosperma gracile,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Rytidosperma gracile,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Rytidosperma gracile,2,Lasso,{}
+Rytidosperma gracile,2,MaxEnt,{}
+Rytidosperma gracile,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Rytidosperma gracile,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Rytidosperma gracile,3,Lasso,{}
+Rytidosperma gracile,3,MaxEnt,{}
+Rytidosperma gracile,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Rytidosperma gracile,4,BRT,"{""learning_rate"": 0.08938045503274801, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8809147566155939}"
+Rytidosperma gracile,4,Lasso,{}
+Rytidosperma gracile,4,MaxEnt,{}
+Rytidosperma gracile,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Rytidosperma setifolium,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Rytidosperma setifolium,0,Lasso,{}
+Rytidosperma setifolium,0,MaxEnt,{}
+Rytidosperma setifolium,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Rytidosperma setifolium,1,BRT,"{""learning_rate"": 0.1029933953817872, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.6036420224200824}"
+Rytidosperma setifolium,1,Lasso,{}
+Rytidosperma setifolium,1,MaxEnt,{}
+Rytidosperma setifolium,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Rytidosperma setifolium,2,BRT,"{""learning_rate"": 0.0352243866602414, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8952697567483674}"
+Rytidosperma setifolium,2,Lasso,{}
+Rytidosperma setifolium,2,MaxEnt,{}
+Rytidosperma setifolium,2,XGBoost,"{""colsample_bytree"": 0.7203816948566781, ""learning_rate"": 0.06958549305380275, ""max_depth"": 7, ""min_child_weight"": 0.6078617167978857, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Rytidosperma setifolium,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Rytidosperma setifolium,3,Lasso,{}
+Rytidosperma setifolium,3,MaxEnt,{}
+Rytidosperma setifolium,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Rytidosperma setifolium,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Rytidosperma setifolium,4,Lasso,{}
+Rytidosperma setifolium,4,MaxEnt,{}
+Rytidosperma setifolium,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Schoenus pauciflorus,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Schoenus pauciflorus,0,Lasso,{}
+Schoenus pauciflorus,0,MaxEnt,{}
+Schoenus pauciflorus,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Schoenus pauciflorus,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Schoenus pauciflorus,1,Lasso,{}
+Schoenus pauciflorus,1,MaxEnt,{}
+Schoenus pauciflorus,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Schoenus pauciflorus,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Schoenus pauciflorus,2,Lasso,{}
+Schoenus pauciflorus,2,MaxEnt,{}
+Schoenus pauciflorus,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Schoenus pauciflorus,3,BRT,"{""learning_rate"": 0.010195776360768216, ""max_depth"": 5, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8165366725466403}"
+Schoenus pauciflorus,3,Lasso,{}
+Schoenus pauciflorus,3,MaxEnt,{}
+Schoenus pauciflorus,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Schoenus pauciflorus,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Schoenus pauciflorus,4,Lasso,{}
+Schoenus pauciflorus,4,MaxEnt,{}
+Schoenus pauciflorus,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Sophora microphylla,0,BRT,"{""learning_rate"": 0.019128933318131994, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.7541842398172579}"
+Sophora microphylla,0,Lasso,{}
+Sophora microphylla,0,MaxEnt,{}
+Sophora microphylla,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Sophora microphylla,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Sophora microphylla,1,Lasso,{}
+Sophora microphylla,1,MaxEnt,{}
+Sophora microphylla,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Sophora microphylla,2,BRT,"{""learning_rate"": 0.018362334947973562, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7297027798641743}"
+Sophora microphylla,2,Lasso,{}
+Sophora microphylla,2,MaxEnt,{}
+Sophora microphylla,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Sophora microphylla,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Sophora microphylla,3,Lasso,{}
+Sophora microphylla,3,MaxEnt,{}
+Sophora microphylla,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Sophora microphylla,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Sophora microphylla,4,Lasso,{}
+Sophora microphylla,4,MaxEnt,{}
+Sophora microphylla,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Veronica odora,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Veronica odora,0,Lasso,{}
+Veronica odora,0,MaxEnt,{}
+Veronica odora,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Veronica odora,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Veronica odora,1,Lasso,{}
+Veronica odora,1,MaxEnt,{}
+Veronica odora,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Veronica odora,2,BRT,"{""learning_rate"": 0.10920160098989123, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6299662226611418}"
+Veronica odora,2,Lasso,{}
+Veronica odora,2,MaxEnt,{}
+Veronica odora,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Veronica odora,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Veronica odora,3,Lasso,{}
+Veronica odora,3,MaxEnt,{}
+Veronica odora,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Veronica odora,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Veronica odora,4,Lasso,{}
+Veronica odora,4,MaxEnt,{}
+Veronica odora,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Hymenophyllum demissum,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Hymenophyllum demissum,0,Lasso,{}
+Hymenophyllum demissum,0,MaxEnt,{}
+Hymenophyllum demissum,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Hymenophyllum demissum,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Hymenophyllum demissum,1,Lasso,{}
+Hymenophyllum demissum,1,MaxEnt,{}
+Hymenophyllum demissum,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Hymenophyllum demissum,2,BRT,"{""learning_rate"": 0.023666625208649667, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.8659448911935582}"
+Hymenophyllum demissum,2,Lasso,{}
+Hymenophyllum demissum,2,MaxEnt,{}
+Hymenophyllum demissum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Hymenophyllum demissum,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Hymenophyllum demissum,3,Lasso,{}
+Hymenophyllum demissum,3,MaxEnt,{}
+Hymenophyllum demissum,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Hymenophyllum demissum,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Hymenophyllum demissum,4,Lasso,{}
+Hymenophyllum demissum,4,MaxEnt,{}
+Hymenophyllum demissum,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Hymenophyllum multifidum,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Hymenophyllum multifidum,0,Lasso,{}
+Hymenophyllum multifidum,0,MaxEnt,{}
+Hymenophyllum multifidum,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Hymenophyllum multifidum,1,BRT,"{""learning_rate"": 0.1029933953817872, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.6036420224200824}"
+Hymenophyllum multifidum,1,Lasso,{}
+Hymenophyllum multifidum,1,MaxEnt,{}
+Hymenophyllum multifidum,1,XGBoost,"{""colsample_bytree"": 0.6735391024698414, ""learning_rate"": 0.07151922491858632, ""max_depth"": 7, ""min_child_weight"": 6.5723298314011664, ""n_estimators"": 500, ""subsample"": 0.6251705558379531}"
+Hymenophyllum multifidum,2,BRT,"{""learning_rate"": 0.0352243866602414, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8952697567483674}"
+Hymenophyllum multifidum,2,Lasso,{}
+Hymenophyllum multifidum,2,MaxEnt,{}
+Hymenophyllum multifidum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Hymenophyllum multifidum,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Hymenophyllum multifidum,3,Lasso,{}
+Hymenophyllum multifidum,3,MaxEnt,{}
+Hymenophyllum multifidum,3,XGBoost,"{""colsample_bytree"": 0.8713200853191412, ""learning_rate"": 0.03496618895323412, ""max_depth"": 6, ""min_child_weight"": 6.400880336942226, ""n_estimators"": 300, ""subsample"": 0.7944798851640937}"
+Hymenophyllum multifidum,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Hymenophyllum multifidum,4,Lasso,{}
+Hymenophyllum multifidum,4,MaxEnt,{}
+Hymenophyllum multifidum,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Hymenophyllum villosum,0,BRT,"{""learning_rate"": 0.10710726211758101, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.9421069958310762}"
+Hymenophyllum villosum,0,Lasso,{}
+Hymenophyllum villosum,0,MaxEnt,{}
+Hymenophyllum villosum,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Hymenophyllum villosum,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Hymenophyllum villosum,1,Lasso,{}
+Hymenophyllum villosum,1,MaxEnt,{}
+Hymenophyllum villosum,1,XGBoost,"{""colsample_bytree"": 0.9359368596705073, ""learning_rate"": 0.048063389244319944, ""max_depth"": 4, ""min_child_weight"": 0.689943954433665, ""n_estimators"": 300, ""subsample"": 0.8502941567563833}"
+Hymenophyllum villosum,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Hymenophyllum villosum,2,Lasso,{}
+Hymenophyllum villosum,2,MaxEnt,{}
+Hymenophyllum villosum,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Hymenophyllum villosum,3,BRT,"{""learning_rate"": 0.06276867366467574, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8557719069369127}"
+Hymenophyllum villosum,3,Lasso,{}
+Hymenophyllum villosum,3,MaxEnt,{}
+Hymenophyllum villosum,3,XGBoost,"{""colsample_bytree"": 0.8713200853191412, ""learning_rate"": 0.03496618895323412, ""max_depth"": 6, ""min_child_weight"": 6.400880336942226, ""n_estimators"": 300, ""subsample"": 0.7944798851640937}"
+Hymenophyllum villosum,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Hymenophyllum villosum,4,Lasso,{}
+Hymenophyllum villosum,4,MaxEnt,{}
+Hymenophyllum villosum,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Kunzea ericoides,0,BRT,"{""learning_rate"": 0.09529329674830204, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.7541128923539743}"
+Kunzea ericoides,0,Lasso,{}
+Kunzea ericoides,0,MaxEnt,{}
+Kunzea ericoides,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Kunzea ericoides,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Kunzea ericoides,1,Lasso,{}
+Kunzea ericoides,1,MaxEnt,{}
+Kunzea ericoides,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Kunzea ericoides,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Kunzea ericoides,2,Lasso,{}
+Kunzea ericoides,2,MaxEnt,{}
+Kunzea ericoides,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Kunzea ericoides,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Kunzea ericoides,3,Lasso,{}
+Kunzea ericoides,3,MaxEnt,{}
+Kunzea ericoides,3,XGBoost,"{""colsample_bytree"": 0.9906765237086511, ""learning_rate"": 0.035207486183311425, ""max_depth"": 5, ""min_child_weight"": 0.6925078452984019, ""n_estimators"": 800, ""subsample"": 0.8644435730482127}"
+Kunzea ericoides,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Kunzea ericoides,4,Lasso,{}
+Kunzea ericoides,4,MaxEnt,{}
+Kunzea ericoides,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Leptospermum scoparium,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Leptospermum scoparium,0,Lasso,{}
+Leptospermum scoparium,0,MaxEnt,{}
+Leptospermum scoparium,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Leptospermum scoparium,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Leptospermum scoparium,1,Lasso,{}
+Leptospermum scoparium,1,MaxEnt,{}
+Leptospermum scoparium,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Leptospermum scoparium,2,BRT,"{""learning_rate"": 0.10920160098989123, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6299662226611418}"
+Leptospermum scoparium,2,Lasso,{}
+Leptospermum scoparium,2,MaxEnt,{}
+Leptospermum scoparium,2,XGBoost,"{""colsample_bytree"": 0.750487090569798, ""learning_rate"": 0.047688276459343565, ""max_depth"": 8, ""min_child_weight"": 1.3076310912259854, ""n_estimators"": 500, ""subsample"": 0.7730138450356747}"
+Leptospermum scoparium,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Leptospermum scoparium,3,Lasso,{}
+Leptospermum scoparium,3,MaxEnt,{}
+Leptospermum scoparium,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Leptospermum scoparium,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Leptospermum scoparium,4,Lasso,{}
+Leptospermum scoparium,4,MaxEnt,{}
+Leptospermum scoparium,4,XGBoost,"{""colsample_bytree"": 0.9165094127308604, ""learning_rate"": 0.02321682003059899, ""max_depth"": 3, ""min_child_weight"": 6.019319893284881, ""n_estimators"": 800, ""subsample"": 0.7110152094580982}"
+Lobelia angulata,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Lobelia angulata,0,Lasso,{}
+Lobelia angulata,0,MaxEnt,{}
+Lobelia angulata,0,XGBoost,"{""colsample_bytree"": 0.64634482011637, ""learning_rate"": 0.03095752635389432, ""max_depth"": 2, ""min_child_weight"": 0.5041998009827593, ""n_estimators"": 800, ""subsample"": 0.6130956707441816}"
+Lobelia angulata,1,BRT,"{""learning_rate"": 0.07788767441468206, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8905974490049929}"
+Lobelia angulata,1,Lasso,{}
+Lobelia angulata,1,MaxEnt,{}
+Lobelia angulata,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Lobelia angulata,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Lobelia angulata,2,Lasso,{}
+Lobelia angulata,2,MaxEnt,{}
+Lobelia angulata,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Lobelia angulata,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Lobelia angulata,3,Lasso,{}
+Lobelia angulata,3,MaxEnt,{}
+Lobelia angulata,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Lobelia angulata,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Lobelia angulata,4,Lasso,{}
+Lobelia angulata,4,MaxEnt,{}
+Lobelia angulata,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Lophozonia menziesii,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Lophozonia menziesii,0,Lasso,{}
+Lophozonia menziesii,0,MaxEnt,{}
+Lophozonia menziesii,0,XGBoost,"{""colsample_bytree"": 0.7729154208697534, ""learning_rate"": 0.09529329674830204, ""max_depth"": 3, ""min_child_weight"": 0.7320346029312591, ""n_estimators"": 300, ""subsample"": 0.9085756429127041}"
+Lophozonia menziesii,1,BRT,"{""learning_rate"": 0.1029933953817872, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.6036420224200824}"
+Lophozonia menziesii,1,Lasso,{}
+Lophozonia menziesii,1,MaxEnt,{}
+Lophozonia menziesii,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Lophozonia menziesii,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Lophozonia menziesii,2,Lasso,{}
+Lophozonia menziesii,2,MaxEnt,{}
+Lophozonia menziesii,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Lophozonia menziesii,3,BRT,"{""learning_rate"": 0.018538519097111003, ""max_depth"": 5, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6626742795364493}"
+Lophozonia menziesii,3,Lasso,{}
+Lophozonia menziesii,3,MaxEnt,{}
+Lophozonia menziesii,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Lophozonia menziesii,4,BRT,"{""learning_rate"": 0.020745082545958225, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6087636791892292}"
+Lophozonia menziesii,4,Lasso,{}
+Lophozonia menziesii,4,MaxEnt,{}
+Lophozonia menziesii,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Lycopodium fastigiatum,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Lycopodium fastigiatum,0,Lasso,{}
+Lycopodium fastigiatum,0,MaxEnt,{}
+Lycopodium fastigiatum,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Lycopodium fastigiatum,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Lycopodium fastigiatum,1,Lasso,{}
+Lycopodium fastigiatum,1,MaxEnt,{}
+Lycopodium fastigiatum,1,XGBoost,"{""colsample_bytree"": 0.7322169212861113, ""learning_rate"": 0.08630382220277526, ""max_depth"": 6, ""min_child_weight"": 0.5479638661283256, ""n_estimators"": 300, ""subsample"": 0.6145076530157262}"
+Lycopodium fastigiatum,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Lycopodium fastigiatum,2,Lasso,{}
+Lycopodium fastigiatum,2,MaxEnt,{}
+Lycopodium fastigiatum,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Lycopodium fastigiatum,3,BRT,"{""learning_rate"": 0.03239045411441735, ""max_depth"": 1, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.6817341235476251}"
+Lycopodium fastigiatum,3,Lasso,{}
+Lycopodium fastigiatum,3,MaxEnt,{}
+Lycopodium fastigiatum,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Lycopodium fastigiatum,4,BRT,"{""learning_rate"": 0.027698000629573307, ""max_depth"": 5, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.7394382624635748}"
+Lycopodium fastigiatum,4,Lasso,{}
+Lycopodium fastigiatum,4,MaxEnt,{}
+Lycopodium fastigiatum,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Melicytus alpinus,0,BRT,"{""learning_rate"": 0.09529329674830204, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.7541128923539743}"
+Melicytus alpinus,0,Lasso,{}
+Melicytus alpinus,0,MaxEnt,{}
+Melicytus alpinus,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Melicytus alpinus,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Melicytus alpinus,1,Lasso,{}
+Melicytus alpinus,1,MaxEnt,{}
+Melicytus alpinus,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Melicytus alpinus,2,BRT,"{""learning_rate"": 0.011064805172138328, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 500, ""subsample"": 0.7145611003858681}"
+Melicytus alpinus,2,Lasso,{}
+Melicytus alpinus,2,MaxEnt,{}
+Melicytus alpinus,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Melicytus alpinus,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Melicytus alpinus,3,Lasso,{}
+Melicytus alpinus,3,MaxEnt,{}
+Melicytus alpinus,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Melicytus alpinus,4,BRT,"{""learning_rate"": 0.027698000629573307, ""max_depth"": 5, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.7394382624635748}"
+Melicytus alpinus,4,Lasso,{}
+Melicytus alpinus,4,MaxEnt,{}
+Melicytus alpinus,4,XGBoost,"{""colsample_bytree"": 0.9133132444193757, ""learning_rate"": 0.011543530953310854, ""max_depth"": 7, ""min_child_weight"": 9.437708223734077, ""n_estimators"": 300, ""subsample"": 0.7968510331780153}"
+Myrsine divaricata,0,BRT,"{""learning_rate"": 0.019128933318131994, ""max_depth"": 3, ""min_samples_leaf"": 1, ""n_estimators"": 300, ""subsample"": 0.7541842398172579}"
+Myrsine divaricata,0,Lasso,{}
+Myrsine divaricata,0,MaxEnt,{}
+Myrsine divaricata,0,XGBoost,"{""colsample_bytree"": 0.8154527425246366, ""learning_rate"": 0.13246997651411746, ""max_depth"": 5, ""min_child_weight"": 2.583165534108668, ""n_estimators"": 800, ""subsample"": 0.8938101414578337}"
+Myrsine divaricata,1,BRT,"{""learning_rate"": 0.02152245326024655, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.8116876674304173}"
+Myrsine divaricata,1,Lasso,{}
+Myrsine divaricata,1,MaxEnt,{}
+Myrsine divaricata,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Myrsine divaricata,2,BRT,"{""learning_rate"": 0.047688276459343565, ""max_depth"": 5, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.8443480905719768}"
+Myrsine divaricata,2,Lasso,{}
+Myrsine divaricata,2,MaxEnt,{}
+Myrsine divaricata,2,XGBoost,"{""colsample_bytree"": 0.7203816948566781, ""learning_rate"": 0.06958549305380275, ""max_depth"": 7, ""min_child_weight"": 0.6078617167978857, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Myrsine divaricata,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Myrsine divaricata,3,Lasso,{}
+Myrsine divaricata,3,MaxEnt,{}
+Myrsine divaricata,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Myrsine divaricata,4,BRT,"{""learning_rate"": 0.11726479481384573, ""max_depth"": 3, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6810892939766695}"
+Myrsine divaricata,4,Lasso,{}
+Myrsine divaricata,4,MaxEnt,{}
+Myrsine divaricata,4,XGBoost,"{""colsample_bytree"": 0.7096035799099226, ""learning_rate"": 0.030810825376738984, ""max_depth"": 4, ""min_child_weight"": 8.375134726136086, ""n_estimators"": 300, ""subsample"": 0.8214474208737621}"
+Notogrammitis billardierei,0,BRT,"{""learning_rate"": 0.013657895432959906, ""max_depth"": 2, ""min_samples_leaf"": 2, ""n_estimators"": 300, ""subsample"": 0.7696015598001748}"
+Notogrammitis billardierei,0,Lasso,{}
+Notogrammitis billardierei,0,MaxEnt,{}
+Notogrammitis billardierei,0,XGBoost,"{""colsample_bytree"": 0.951120934370068, ""learning_rate"": 0.015540957707097966, ""max_depth"": 2, ""min_child_weight"": 1.3539122377187087, ""n_estimators"": 800, ""subsample"": 0.840629379790151}"
+Notogrammitis billardierei,1,BRT,"{""learning_rate"": 0.016452115093769093, ""max_depth"": 3, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8757695468931029}"
+Notogrammitis billardierei,1,Lasso,{}
+Notogrammitis billardierei,1,MaxEnt,{}
+Notogrammitis billardierei,1,XGBoost,"{""colsample_bytree"": 0.8188712121366428, ""learning_rate"": 0.013966275029006258, ""max_depth"": 6, ""min_child_weight"": 0.9071370300057066, ""n_estimators"": 300, ""subsample"": 0.9031971302974766}"
+Notogrammitis billardierei,2,BRT,"{""learning_rate"": 0.10920160098989123, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6299662226611418}"
+Notogrammitis billardierei,2,Lasso,{}
+Notogrammitis billardierei,2,MaxEnt,{}
+Notogrammitis billardierei,2,XGBoost,"{""colsample_bytree"": 0.7393877539179389, ""learning_rate"": 0.0202492903330288, ""max_depth"": 7, ""min_child_weight"": 2.0132875783282924, ""n_estimators"": 300, ""subsample"": 0.6022542097546514}"
+Notogrammitis billardierei,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Notogrammitis billardierei,3,Lasso,{}
+Notogrammitis billardierei,3,MaxEnt,{}
+Notogrammitis billardierei,3,XGBoost,"{""colsample_bytree"": 0.7213407476179011, ""learning_rate"": 0.02105959413147665, ""max_depth"": 6, ""min_child_weight"": 0.5226821984023258, ""n_estimators"": 300, ""subsample"": 0.6280397571413855}"
+Notogrammitis billardierei,4,BRT,"{""learning_rate"": 0.011281719799915444, ""max_depth"": 1, ""min_samples_leaf"": 4, ""n_estimators"": 500, ""subsample"": 0.6593244149803661}"
+Notogrammitis billardierei,4,Lasso,{}
+Notogrammitis billardierei,4,MaxEnt,{}
+Notogrammitis billardierei,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"
+Ozothamnus leptophyllus,0,BRT,"{""learning_rate"": 0.02262071388511772, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""subsample"": 0.6117582601415582}"
+Ozothamnus leptophyllus,0,Lasso,{}
+Ozothamnus leptophyllus,0,MaxEnt,{}
+Ozothamnus leptophyllus,0,XGBoost,"{""colsample_bytree"": 0.9977468622628457, ""learning_rate"": 0.034890488105564686, ""max_depth"": 4, ""min_child_weight"": 1.7951337688909428, ""n_estimators"": 300, ""subsample"": 0.6219152483157016}"
+Ozothamnus leptophyllus,1,BRT,"{""learning_rate"": 0.048063389244319944, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.6641990440144463}"
+Ozothamnus leptophyllus,1,Lasso,{}
+Ozothamnus leptophyllus,1,MaxEnt,{}
+Ozothamnus leptophyllus,1,XGBoost,"{""colsample_bytree"": 0.8027259418569507, ""learning_rate"": 0.010597012230467067, ""max_depth"": 3, ""min_child_weight"": 1.1008535314223644, ""n_estimators"": 300, ""subsample"": 0.6037791192056579}"
+Ozothamnus leptophyllus,2,BRT,"{""learning_rate"": 0.02243723087459104, ""max_depth"": 1, ""min_samples_leaf"": 2, ""n_estimators"": 500, ""subsample"": 0.6573460391933196}"
+Ozothamnus leptophyllus,2,Lasso,{}
+Ozothamnus leptophyllus,2,MaxEnt,{}
+Ozothamnus leptophyllus,2,XGBoost,"{""colsample_bytree"": 0.7393013705088983, ""learning_rate"": 0.012205540079025022, ""max_depth"": 4, ""min_child_weight"": 5.166090340522959, ""n_estimators"": 300, ""subsample"": 0.6663014528785822}"
+Ozothamnus leptophyllus,3,BRT,"{""learning_rate"": 0.011519258540279801, ""max_depth"": 4, ""min_samples_leaf"": 4, ""n_estimators"": 300, ""subsample"": 0.8942643873080585}"
+Ozothamnus leptophyllus,3,Lasso,{}
+Ozothamnus leptophyllus,3,MaxEnt,{}
+Ozothamnus leptophyllus,3,XGBoost,"{""colsample_bytree"": 0.7945668779623369, ""learning_rate"": 0.01392907663821428, ""max_depth"": 4, ""min_child_weight"": 3.534817337225925, ""n_estimators"": 500, ""subsample"": 0.6512338619350092}"
+Ozothamnus leptophyllus,4,BRT,"{""learning_rate"": 0.029549263937524273, ""max_depth"": 2, ""min_samples_leaf"": 4, ""n_estimators"": 200, ""subsample"": 0.7626827366797286}"
+Ozothamnus leptophyllus,4,Lasso,{}
+Ozothamnus leptophyllus,4,MaxEnt,{}
+Ozothamnus leptophyllus,4,XGBoost,"{""colsample_bytree"": 0.6326615411898063, ""learning_rate"": 0.040068809998213106, ""max_depth"": 2, ""min_child_weight"": 3.4876142822542247, ""n_estimators"": 300, ""subsample"": 0.6593244149803661}"

@@ -1,0 +1,10 @@
+Item,Value
+Source,Allan Herbarium CHR version 1.228
+Plant species,49
+Retained presences,10084
+Presences per species,150 to 410
+Background pool,10000
+Species modeling rows,110924
+Spatial thinning,1 km NZMG grid
+Outer and inner design,5 outer 100 km folds and 2 spatial inner folds
+Taxonomic decisions,43 GBIF accepted matches and 6 regional decisions

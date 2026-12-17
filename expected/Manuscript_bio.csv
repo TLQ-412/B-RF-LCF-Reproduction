@@ -1,0 +1,20 @@
+Code,Predictor
+Bio1,Annual mean temperature
+Bio2,Mean diurnal temperature range
+Bio3,Isothermality
+Bio4,Temperature seasonality
+Bio5,Maximum temperature warmest month
+Bio6,Minimum temperature coldest month
+Bio7,Temperature annual range
+Bio8,Mean temperature wettest quarter
+Bio9,Mean temperature driest quarter
+Bio10,Mean temperature warmest quarter
+Bio11,Mean temperature coldest quarter
+Bio12,Annual precipitation
+Bio13,Precipitation wettest month
+Bio14,Precipitation driest month
+Bio15,Precipitation seasonality
+Bio16,Precipitation wettest quarter
+Bio17,Precipitation driest quarter
+Bio18,Precipitation warmest quarter
+Bio19,Precipitation coldest quarter

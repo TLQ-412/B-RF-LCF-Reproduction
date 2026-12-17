@@ -1,0 +1,3 @@
+B-RF-LCF | Spatial prediction for 49 New Zealand plant species
+Reproduction package 1.0
+WorldClim 2.1 predictors are reconstructed locally from the provider grids.

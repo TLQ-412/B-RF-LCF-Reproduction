@@ -1,0 +1,13 @@
+Component,Fixed setting
+RF,500 trees; square-root feature sampling; balanced weights
+Feature screening,L1 LogisticRegressionCV; 10 C values; up to 3 folds; AP scoring
+Token width and PLE,32-dimensional tokens; 4 intervals; 5 training-quantile knots
+Convolution,Kernel size 3; GELU; residual connection; LayerNorm
+Transformer,1 layer; 2 heads; 16 dimensions per head
+Attention,Q/K L2 normalization; epsilon 1e-6; initial temperature 4
+Objective,Focal gamma 2; auxiliary fusion Brier coefficient 0.1
+Optimizer,AdamW; learning rate 0.0005; weight decay 0.0001
+Training,60 epochs; batch size 64; cosine period 60; clipping norm 1
+EMA,Decay 0.99 per step; initialization from the first update
+Initialization offsets,"0, 1000, 2000"
+Inference,Mapped member average; equal RF and neural weights
