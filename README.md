@@ -1,10 +1,12 @@
 # B-RF-LCF | Spatial prediction for 49 New Zealand plant species
 
-## [Windows · Download, verify and extract Data S1 in one click](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/Download_Data_S1.cmd)
+## [Windows · Download, verify and extract Data S1 in one click](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/Download_Data_S1.cmd)
 
-Save [Download_Data_S1.cmd](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/Download_Data_S1.cmd) in a short, writable folder and double-click it. The script downloads the **298 MB** release, automatically retries interrupted transfers, verifies the ZIP, then extracts and checks all 625 files in `Data_S1_v1.0.0\B-RF-LCF` beside the script. Open `START_HERE.md` there.
+Save [Download_Data_S1.cmd](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/Download_Data_S1.cmd) in a short, writable folder and double-click it. The script downloads the **298 MB** release, automatically retries interrupted transfers, verifies the ZIP, then extracts and checks all 625 files in `Data_S1_v1.0.1\B-RF-LCF` beside the script. Open `START_HERE.md` there.
 
-**[Direct ZIP for all platforms](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip)** · [View the Windows script](Download_Data_S1.cmd) · [Release notes](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.0)
+**[Direct ZIP for all platforms](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/SData1_Review_Data_and_Code.zip)** · [View the Windows script](Download_Data_S1.cmd) · [Release notes](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.1)
+
+[Supplementary Information (PDF)](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/08_Supplementary_Information.pdf) · [Tables S1–S23 (ZIP)](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/Supplementary_Tables_S1-S23.zip)
 
 The downloader uses Windows PowerShell and the built-in `curl.exe`. It needs about 1 GB of free space. If the connection stays offline or you close the window, run the same script in the same folder to continue. Downloading Data S1 does not install software or run any models.
 
@@ -16,19 +18,19 @@ For the direct ZIP, extract it before use. Run `Review.cmd` for CPU checks or `Q
 SHA-256 of `Download_Data_S1.cmd`
 
 ```text
-70c3524833d4fa64ab3bb2dff8b391131c0df36912fd94ab2f0ebe1852453bdf
+e1b231ac328ed754ef6920e4cc8158e18c37ac26742efd219e6c14dd985a9cfd
 ```
 
-The file `SData1_Review_Data_and_Code.zip` contains 625 files (298,018,706 bytes). Its SHA-256 checksum is
+The file `SData1_Review_Data_and_Code.zip` contains 625 files (297,829,529 bytes). Its SHA-256 checksum is
 
 ```text
-736d0b5eaf395336c0792ed1ed27123bc5b76cef5a7de45fc881710f4a76b330
+eddb19c15bc72000052da6ab7d9e25ed8cd5f81eacb1d5a2efb0c13c790734ec
 ```
 
 For a resumable download, open a terminal in a writable folder and run the command below. If it stops, run the same command again in the same folder. It continues from the bytes already saved by curl. Use a fresh folder if it contains a different file with the same name.
 
 ```powershell
-curl.exe -fL -C - -o SData1_Review_Data_and_Code.zip "https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip"
+curl.exe -fL -C - -o SData1_Review_Data_and_Code.zip "https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/SData1_Review_Data_and_Code.zip"
 ```
 
 On Linux or macOS, use `curl` in place of `curl.exe`. To check the completed file on Windows, run `Get-FileHash .\SData1_Review_Data_and_Code.zip -Algorithm SHA256` in PowerShell and compare the result with the value above.
@@ -43,10 +45,10 @@ We compared a random forest (RF) with a model that combines its predictions with
 
 ## Supplementary materials and study data
 
-* [Supplementary Information (PDF)](supplementary/Supplementary_Information.pdf) includes the species register, metric definitions, Figure S1 and a worked example.
+* [Supplementary Information (PDF)](supplementary/Supplementary_Information.pdf) includes the species register, metric definitions, Figure S1 and a worked example. Table S19 lists 19 CHELSA predictors and four scores for 479 held-out records. Page 5 explains how to link these records to the WorldClim predictors reconstructed locally.
 * [Table index](tables/TABLE_INDEX.csv) · [Tables S1–S23 as individual CSV files](tables/) · [All 23 tables and the index (ZIP)](supplementary/Supplementary_Tables_S1-S23.zip)
 * [Figure S1 (PDF)](Data_S1/maps/Figure_S1.pdf) · [Mapped predictions (GeoTIFF)](Data_S1/maps/paired_suitability_WGS84.tif)
-* **Data S1** comprises the data, code and documentation in this repository. The [version 1.0.0 release](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.0) preserves the study package.
+* **Data S1** comprises the data, code and documentation in this repository. The [version 1.0.1 release](https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/tag/v1.0.1) preserves the study package.
 
 The data needed to reproduce the analyses are available free of charge for academic use. This repository provides the study records, survey inputs, CHELSA values, spatial folds and predictions. The software retrieves WorldClim grids directly from the provider and creates the full input table on your computer. See [data use and attribution](LICENSES.md) before sharing or adapting the data.
 

@@ -8,13 +8,13 @@ if /i not "%~1"=="--no-pause" pause
 exit /b %result%
 
 # BEGIN POWERSHELL
-# Data S1 v1.0.0. The code below runs locally. Downloaded files are never executed.
+# Data S1 v1.0.1. The code below runs locally. Downloaded files are never executed.
 $ErrorActionPreference = 'Stop'
-$url = 'https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.0/SData1_Review_Data_and_Code.zip'
-$size = 298018706L
-$zipHash = '736d0b5eaf395336c0792ed1ed27123bc5b76cef5a7de45fc881710f4a76b330'
-$listHash = '8f844b5dfb9580051d8a01ed5e1ec46b59043c8c66a2df698b276d01fb83cd9c'
-$dir = Join-Path ([IO.Path]::GetDirectoryName($env:S1_LAUNCHER)) 'Data_S1_v1.0.0'
+$url = 'https://github.com/TLQ-412/B-RF-LCF-Reproduction/releases/download/v1.0.1/SData1_Review_Data_and_Code.zip'
+$size = 297829529L
+$zipHash = 'eddb19c15bc72000052da6ab7d9e25ed8cd5f81eacb1d5a2efb0c13c790734ec'
+$listHash = 'ddbe0c3af643bbb7f8a4e1c6012045bfa7acd73f9a5cf008a80d9eaba9185998'
+$dir = Join-Path ([IO.Path]::GetDirectoryName($env:S1_LAUNCHER)) 'Data_S1_v1.0.1'
 $zip = Join-Path $dir 'SData1_Review_Data_and_Code.zip'
 $part = "$zip.part"
 $dest = Join-Path $dir 'B-RF-LCF'
@@ -70,7 +70,7 @@ function Get-DataArchive {
 
 function Test-DataFiles([string]$Folder) {
     $manifest = Join-Path $Folder 'checksums.csv'
-    if ((Get-FileHash -LiteralPath $manifest -Algorithm SHA256).Hash -ne $listHash) { throw 'The file manifest does not match Data S1 v1.0.0.' }
+    if ((Get-FileHash -LiteralPath $manifest -Algorithm SHA256).Hash -ne $listHash) { throw 'The file manifest does not match Data S1 v1.0.1.' }
     $rows = @(Import-Csv -LiteralPath $manifest -Encoding UTF8)
     if ($rows.Count -ne 624) { throw 'Unexpected file count in the manifest.' }
     foreach ($row in $rows) {
@@ -81,7 +81,7 @@ function Test-DataFiles([string]$Folder) {
 }
 
 function Start-DataDownload {
-    Write-Host 'B-RF-LCF | Data S1 v1.0.0 | Windows download and verification'
+    Write-Host 'B-RF-LCF | Data S1 v1.0.1 | Windows download and verification'
     Write-Host "Destination: $dir"
     if ($dir.Length -gt 118) { throw 'Move this launcher to a shorter writable path and try again.' }
     [void][IO.Directory]::CreateDirectory($dir)
