@@ -1,0 +1,754 @@
+{
+  "status": "PASS",
+  "source": "CHELSA v2.1 historical climatology 1981–2010",
+  "source_documentation": "https://www.chelsa-climate.org/datasets/chelsa_bioclim",
+  "global_data_access": "Native raster cells read as ranged windows and copied to local GeoTIFF clips",
+  "values": "GeoTIFF band scale and offset applied; original native cell assignment; no interpolation",
+  "coordinate_rows": 20084,
+  "valid_coordinates": 20084,
+  "original_species_rows": 110924,
+  "common_valid_species_rows": 110924,
+  "layers": [
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio1_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"799ffe2e872a89a949f045268d721b62\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:32 GMT",
+        "Content-Length": "115490323"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "85e70576aaa3ed9af730fd2c04796e6401366ed6d49c3b58d8937ac711aa39ab",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": -5.650000095367432,
+      "decoded_max": 16.649999618530273
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio2_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"1a2ffa781b12fd86253e13d8591f513e\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:32 GMT",
+        "Content-Length": "65178902"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "28b2e354e8efeb2285fcfa857853bf7e76ce7353cfc14c461a64fca1e1c10ec2",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 1.2000000476837158,
+      "decoded_max": 10.300000190734863
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio3_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"ac7fe53192df8ec766b5159bd95672ff-68\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:46 GMT",
+        "Content-Length": "355536492"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "float32",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": 3.4028234663852886e+38,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "da1f42eec8fc8846f9e6fe46f7491e3b0e84227f059c644b58dcefd4506114e1",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 0.16699999570846558,
+      "decoded_max": 0.4739999771118164
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio4_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"783b81bd383f591798ea3a210e189d07-88\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:50 GMT",
+        "Content-Length": "457053433"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "04c85a8859c6db54a8fe9184d6031c51acc332f976e47f58936fef31bb6bbc84",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 136.3000030517578,
+      "decoded_max": 538.7999877929688
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio5_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"fc479ab184ad9d324e033ee13d057cfa\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:43 GMT",
+        "Content-Length": "126368334"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "a4b496fa0d7695b1c19e0e3a150052e367df769eadb07601911215d4bcacf9f0",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 4.150000095367432,
+      "decoded_max": 24.450000762939453
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio6_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"49b5338d497a844342e2f771f8e10ab6\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:43 GMT",
+        "Content-Length": "117685874"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "16f3375e809b806ccfeaf42b566a0dcea274da3ea4df6546df42878a0963465f",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": -15.649999618530273,
+      "decoded_max": 13.350000381469727
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio7_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"562c4967b3aa15dace41db8ee163bd97\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:47 GMT",
+        "Content-Length": "126959379"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "4c812fd6651a5549341275385932e93ddcc44fb5e9bab8850e48ea7c85292a7b",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 5.699999809265137,
+      "decoded_max": 24.100000381469727
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio8_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"9986c119ea8eb6d5ee302497c114e520\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:48 GMT",
+        "Content-Length": "129024254"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "4ac596a3a5d41bb333ca6068f8d7c74f146e52d69ec83e028552e46f1c26dc2b",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": -6.550000190734863,
+      "decoded_max": 16.149999618530273
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio9_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"1b3138e29f629a81a026e77535e1539a\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:50 GMT",
+        "Content-Length": "122196972"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "9f9bf45df5c63ac84d2a8a7d73615bd24db154380109fb53c574e587c767603d",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": -10.850000381469727,
+      "decoded_max": 19.850000381469727
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio10_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"8f55e45fe6b0e8e9339e8c63cd551fdb\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:12:59 GMT",
+        "Content-Length": "123145240"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "ef7bc90c7d1248b0a37752bb3144e724c9e8357c19b936f3c72968fd3c3b3bc1",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": -0.44999998807907104,
+      "decoded_max": 19.950000762939453
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio11_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"800354273c91bd76d531bfac93401e62\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:12:59 GMT",
+        "Content-Length": "114289353"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": -273.15,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "253e19c4d56e852807aed1b576ea9014d14aaba61ae7e82b3f96436a3c138b96",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": -10.850000381469727,
+      "decoded_max": 14.25
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio12_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"8d4f0130e23a16158c1a50460ce50bc7-125\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:23 GMT",
+        "Content-Length": "655151886"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "e8d401748936acf6314b9358a7ee82823edb9cee1e9f2279fb9ace544ce4547e",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 402.5,
+      "decoded_max": 6553.5
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio13_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"f3fa2bd9c768270b1fa5eae188e09eb9-58\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:11 GMT",
+        "Content-Length": "302056440"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "83ba12b95427838a43a4122663a2790dca8ea62bee6d5c44a3e7ed839844b34a",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 48.79999923706055,
+      "decoded_max": 950.4000244140625
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio14_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"a4fc9593bdc3b8cce0c27598f55f9cba\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:04 GMT",
+        "Content-Length": "178915498"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "04a1fdb7f118c061c48f4ce92b1bf3878e629e255a20a462d9c17bf2607e8f24",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 23.399999618530273,
+      "decoded_max": 571.7999877929688
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio15_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"e290d3effcf720e3b3db276f6276e64e\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:13 GMT",
+        "Content-Length": "188425245"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515001,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": null,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "f632cd818ce423180e962ebf5018be6deea757555c1f5b34be282b349ff852f8",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 7.400000095367432,
+      "decoded_max": 38.400001525878906
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio16_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"548c7bccc1a219e17d317698718bd393-91\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:30 GMT",
+        "Content-Length": "473777041"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "29979b72e5a1ff4345548dddf60697c36083232eebe61d9bbf777a8202256fcf",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 124.4000015258789,
+      "decoded_max": 2654.60009765625
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio17_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"863900d1229eca5914524e10c8f19cd3-66\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:28 GMT",
+        "Content-Length": "345567884"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "a30248ce781f8ebcd0201a2998ce067777c73550605157d6aa93d570d831c181",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 77.9000015258789,
+      "decoded_max": 1914.199951171875
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio18_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"e20ed1b6d385a201f4d90b69828a894f-84\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:38 GMT",
+        "Content-Length": "438957395"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "a0683ed341a5f736d57daa2e2e4ad0a49afbff7be1f65212fe90431484d61056",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 122.30000305175781,
+      "decoded_max": 2318.300048828125
+    },
+    {
+      "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio19_1981-2010_V.2.1.tif",
+      "remote_headers": {
+        "ETag": "\"02998f743af16919e0e46b90b09987ae-76\"",
+        "Last-Modified": "Fri, 13 Sep 2024 01:13:39 GMT",
+        "Content-Length": "394609300"
+      },
+      "source_shape": [
+        20880,
+        43200
+      ],
+      "source_transform": [
+        0.0083333333,
+        0.0,
+        -180.00013888885002,
+        0.0,
+        -0.0083333333,
+        83.99986041515,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_window": [
+        14157,
+        41518,
+        1625,
+        1565
+      ],
+      "dtype": "uint16",
+      "scale": 0.1,
+      "offset": 0.0,
+      "nodata": 65535.0,
+      "band_tags": {},
+      "band_unit": null,
+      "clip_sha256": "8f62423b3cf509b6b869abf6a750b70f65b565e20b2141a724176da7f63e5d6f",
+      "n_invalid_at_frozen_coordinates": 0,
+      "decoded_min": 81.4000015258789,
+      "decoded_max": 1914.199951171875
+    }
+  ]
+}

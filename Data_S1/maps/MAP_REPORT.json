@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "species": "Asplenium hookerianum",
+  "fold": 0,
+  "crs": "EPSG:4326",
+  "bounds": [
+    165.99999999999986,
+    -47.508333333333326,
+    179.00833333333318,
+    -34.0
+  ],
+  "shape": [
+    1621,
+    1561
+  ],
+  "grid_resolution_degrees": [
+    0.00833333333333333,
+    0.00833333333333333
+  ],
+  "shared_valid_grid_cells": 416993,
+  "worldclim_bio1_natural_mask_cells": 416993,
+  "common_cells_sampled_at_native_resolution": true,
+  "missing_color": "#EEF0F2",
+  "score_color_limits": [
+    0,
+    1
+  ],
+  "difference_color_limits": [
+    -1,
+    1
+  ],
+  "score_spatial_spearman": 0.6122984008616646,
+  "mean_abs_score_change": 0.05645883782293308,
+  "fold_inference_reload_checks": {
+    "WorldClim": {
+      "retained_fold_test_rows": 479,
+      "reloaded_vs_saved_fold_max_abs_error": 0.0,
+      "reloaded_vs_frozen_worldclim_max_abs_error": 5.551115123125783e-17
+    },
+    "CHELSA": {
+      "retained_fold_test_rows": 479,
+      "reloaded_vs_saved_fold_max_abs_error": 0.0,
+      "reloaded_vs_frozen_worldclim_max_abs_error": null
+    }
+  },
+  "elapsed_seconds": 71.70299999997951,
+  "TIF_sha256": "f017a2c0cf346363709ed143e5f20b2fa2a42e43d713376d5752e93771ca2955"
+}

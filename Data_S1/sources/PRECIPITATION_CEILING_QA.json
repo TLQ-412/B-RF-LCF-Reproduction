@@ -1,0 +1,16 @@
+{
+  "observations": {
+    "distinct_locations": 148,
+    "distinct_presences": 81,
+    "distinct_background": 67,
+    "species_model_rows": 828,
+    "species_model_rows_total": 110924
+  },
+  "distinct_locations_total": 20084,
+  "band": "CHELSA BIO12",
+  "encoded_unsigned_ceiling": 65535,
+  "decoded_ceiling": 6553.5,
+  "band_nodata": null,
+  "treatment": "Retain the native values. The official source band does not mark this value as NoData.",
+  "interpretation": "Values at the uint16 ceiling imply possible top-coding in annual precipitation. No attempt is made to infer their uncapped magnitude."
+}

@@ -1,0 +1,60 @@
+{
+  "query_date": "2026-11-25",
+  "query_name": "Agrostis capillaris",
+  "request_url": "https://services.itis.gov/?q=nameWOInd%3A%22Agrostis+capillaris%22+AND+kingdom%3APlantae&rows=100&wt=json&fl=tsn%2CnameWOInd%2Cusage%2Crank%2Ckingdom%2CtaxonAuthor%2CacceptedTSN%2CunacceptReason%2CtaxonCompleteness%2CupdateDate",
+  "response": {
+    "responseHeader": {
+      "status": 0,
+      "QTime": 0,
+      "params": {
+        "q": "nameWOInd:\"Agrostis capillaris\" AND kingdom:Plantae",
+        "fl": "tsn,nameWOInd,usage,rank,kingdom,taxonAuthor,acceptedTSN,unacceptReason,taxonCompleteness,updateDate",
+        "rows": "100",
+        "wt": "json"
+      }
+    },
+    "response": {
+      "numFound": 2,
+      "start": 0,
+      "numFoundExact": true,
+      "docs": [
+        {
+          "tsn": "785442",
+          "nameWOInd": "Agrostis capillaris",
+          "usage": "not accepted",
+          "unacceptReason": "other, see comments",
+          "taxonAuthor": "Huds.",
+          "kingdom": "Plantae",
+          "rank": "Species",
+          "acceptedTSN": [
+            "185249"
+          ],
+          "updateDate": "2010-11-30 00:00:00"
+        },
+        {
+          "tsn": "185249",
+          "nameWOInd": "Agrostis capillaris",
+          "usage": "accepted",
+          "taxonAuthor": "L.",
+          "kingdom": "Plantae",
+          "rank": "Species",
+          "updateDate": "2010-11-30 00:00:00"
+        }
+      ]
+    }
+  },
+  "resolved_accepted_tsns": [],
+  "result": {
+    "itis_query_date": "2026-11-25",
+    "itis_query_name": "Agrostis capillaris",
+    "itis_status": "multiple_records_one_accepted_target",
+    "itis_exact_record_count": 2,
+    "itis_exact_records": "785442 Agrostis capillaris Huds. | 185249 Agrostis capillaris L.",
+    "itis_matched_tsns": "185249 | 785442",
+    "itis_accepted_tsns": "185249",
+    "itis_accepted_names": "Agrostis capillaris",
+    "itis_accepted_records": "185249 Agrostis capillaris L.",
+    "itis_search_url": "https://services.itis.gov/?q=nameWOInd%3A%22Agrostis+capillaris%22+AND+kingdom%3APlantae&rows=100&wt=json&fl=tsn%2CnameWOInd%2Cusage%2Crank%2Ckingdom%2CtaxonAuthor%2CacceptedTSN%2CunacceptReason%2CtaxonCompleteness%2CupdateDate",
+    "itis_note": "All exact-name records retained with authorship. Review in conjunction with S17."
+  }
+}

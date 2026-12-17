@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-25",
+  "queries": 49,
+  "counts": {
+    "no_exact_species_name_in_query": 40,
+    "multiple_records_one_accepted_target": 1,
+    "exact_accepted_name": 8
+  },
+  "matched": 9,
+  "regional_names": [
+    "Blechnum procerum",
+    "Fuscospora cliffortioides",
+    "Lophozonia menziesii",
+    "Lycopodium fastigiatum",
+    "Phyllocladus alpinus",
+    "Pseudognaphalium lanatum"
+  ],
+  "roster_changed": false
+}

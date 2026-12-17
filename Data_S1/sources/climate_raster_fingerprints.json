@@ -1,0 +1,466 @@
+{
+  "upstream_release_unverified": false,
+  "note": "The release match is established by full retained-cell numerical comparison, not identical TIFF container bytes or an assertion about the original download event.",
+  "rasters": [
+    {
+      "file": "bio1.tif",
+      "sha256": "4993fd4ea23ff3615ce18865d1b8a787ecfd9abcf6e1ea3cbcd2954101017e83",
+      "bytes": 484562539,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio2.tif",
+      "sha256": "d4f85f891af56e97c7c2a75eb124084104e90a7e4fde5e6878a30e7c4e4166c5",
+      "bytes": 484562549,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio3.tif",
+      "sha256": "97ce417d928f44596467c4abb12944006ac4756cfbd8524d8a65c7e2908de28e",
+      "bytes": 484562551,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio4.tif",
+      "sha256": "ae1b7b4bc2790e2d9bd47bd02c0ae66e57bb72638b84197347f66d6031f9769a",
+      "bytes": 484562551,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio5.tif",
+      "sha256": "60aca576048fd55f4f8f4ed06df01108b2e52be0950f48a0e5bda4232a77c2b7",
+      "bytes": 484562551,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio6.tif",
+      "sha256": "78bf75744733a99a79c7623fdb64cc51b6cb9f42966945c59512cd4dec9ca0f5",
+      "bytes": 484562551,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio7.tif",
+      "sha256": "792b998485674d6d9a3095c22350b32444dfc2eca06a3cd2561735a80f83ec44",
+      "bytes": 484562537,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio8.tif",
+      "sha256": "af73e849f82475155ab0f56cd79b21a90f245ea26f211f2ed7254e1f9974e8ee",
+      "bytes": 484562553,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio9.tif",
+      "sha256": "435c5a78839c3483634b23d42a103f62943beb171a5879e6f400420ea1a05ddb",
+      "bytes": 484562553,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio10.tif",
+      "sha256": "4ffaac58e88769adfdd20e7db18c317c04c863c0fc936865e8f592a846847579",
+      "bytes": 484562553,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio11.tif",
+      "sha256": "fc8af36d2dfe01df9d2c18c1cde4ca0bec77c3264eec701f5495e627893bdfa3",
+      "bytes": 484562553,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio12.tif",
+      "sha256": "60dba832889a344c5163cab9582b365a35942dd03ea8d8757ea93dab473de153",
+      "bytes": 484562529,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio13.tif",
+      "sha256": "0cadd6c962b12327e8ea21ec4334ff55099733ddb82f0a9ddd98e62a78b49611",
+      "bytes": 484562527,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio14.tif",
+      "sha256": "c06b1fe4bae7677984fe4166e0621fab9d0e088a4100ff981a82b01ad8965eb3",
+      "bytes": 484562525,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio15.tif",
+      "sha256": "085321e13567513b124602fa1f1d60d36eb8e8495b9cea95ca4bd883026dae17",
+      "bytes": 484562551,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio16.tif",
+      "sha256": "18dba40f53db8a98f1c3f403436465e5ef2aee7d227b3dd46148958be042952d",
+      "bytes": 484562529,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio17.tif",
+      "sha256": "56d6bfb35b29c501d1747646c0ad08e6ce6b05afe4a45ab5bd3aa2ea113fe37b",
+      "bytes": 484562527,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio18.tif",
+      "sha256": "9fa29d82ed61afd226f1481182687e7eea4575485fe1f6a70289628cf463fd28",
+      "bytes": 484562527,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    },
+    {
+      "file": "bio19.tif",
+      "sha256": "33cd70e80658ce2d5f60018addc789cb958abf258fc91614c5ad376c5e2f3a5d",
+      "bytes": 484562527,
+      "tags": {
+        "AREA_OR_POINT": "Area"
+      },
+      "description": [
+        null
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.00833333333333333,
+        0.00833333333333333
+      ],
+      "bounds": [
+        -178.83333333333334,
+        -52.62499999999999,
+        179.06666666666652,
+        -29.225
+      ],
+      "width": 42948,
+      "height": 2808
+    }
+  ],
+  "content_reference_release": "WorldClim2.1 30arcsecond bioclimatic layers,1970-2000",
+  "release_identification_method": "Every retained valid cell of all19 local rasters matches the aligned official WorldClim2.1 reference exactly; see WORLDCLIM_ALL19_COMPARISON.json.",
+  "original_download_history_known": false,
+  "original_transfer_source": "Existing local files supplied by a research colleague; original download record unavailable."
+}

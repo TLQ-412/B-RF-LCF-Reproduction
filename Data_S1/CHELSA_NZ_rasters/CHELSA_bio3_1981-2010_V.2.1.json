@@ -1,0 +1,36 @@
+{
+  "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio3_1981-2010_V.2.1.tif",
+  "remote_headers": {
+    "ETag": "\"ac7fe53192df8ec766b5159bd95672ff-68\"",
+    "Last-Modified": "Fri, 13 Sep 2024 01:13:46 GMT",
+    "Content-Length": "355536492"
+  },
+  "source_shape": [
+    20880,
+    43200
+  ],
+  "source_transform": [
+    0.0083333333,
+    0.0,
+    -180.00013888885002,
+    0.0,
+    -0.0083333333,
+    83.99986041515001,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "source_window": [
+    14157,
+    41518,
+    1625,
+    1565
+  ],
+  "dtype": "float32",
+  "scale": 0.1,
+  "offset": 0.0,
+  "nodata": 3.4028234663852886e+38,
+  "band_tags": {},
+  "band_unit": null,
+  "clip_sha256": "da1f42eec8fc8846f9e6fe46f7491e3b0e84227f059c644b58dcefd4506114e1"
+}

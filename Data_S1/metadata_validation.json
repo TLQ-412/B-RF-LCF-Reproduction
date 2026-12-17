@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "metadata_file": "metadata_iso19139.xml",
+  "metadata_sha256": "e8351eef8500cdaabcde732095076f10fa2c4d006d6a7cdedc722dfbcae072ff",
+  "schema": "https://schemas.opengis.net/iso/19139/20070417/gmd/gmd.xsd",
+  "schema_sha256": "62c01b7ac3a6d283a2ea4ac72891bc1b912ff43016367b8df30ec7a8dfa583b1",
+  "dependency_digests": {
+    "https://www.w3.org/1999/xlink.xsd": "c3dbbaa28b884377ecd4a6c49d1f12566d8227cb0dce8ced10c0f66f8fa266e3",
+    "https://www.w3.org/2001/xml.xsd": "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c"
+  },
+  "scope": "XML schema validation for the ISO 19139:2007 encoding of ISO 19115 metadata.",
+  "errors": []
+}

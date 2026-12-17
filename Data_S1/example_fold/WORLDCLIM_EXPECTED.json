@@ -1,0 +1,27 @@
+{
+  "n_rows": 2035,
+  "fields": [
+    "bio1.tif",
+    "bio2.tif",
+    "bio3.tif",
+    "bio4.tif",
+    "bio5.tif",
+    "bio6.tif",
+    "bio7.tif",
+    "bio8.tif",
+    "bio9.tif",
+    "bio10.tif",
+    "bio11.tif",
+    "bio12.tif",
+    "bio13.tif",
+    "bio14.tif",
+    "bio15.tif",
+    "bio16.tif",
+    "bio17.tif",
+    "bio18.tif",
+    "bio19.tif"
+  ],
+  "dtype": "little-endian float32",
+  "ordering": "as supplied in sample_roles_and_coordinates.csv",
+  "float32_row_major_sha256": "d52bf4c8bb8ba6b638986829a0b6f4e4bb45fbf6ed09802482a68c73d3d502b5"
+}

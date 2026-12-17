@@ -1,0 +1,47 @@
+{
+  "query_date": "2026-11-25",
+  "query_name": "Rytidosperma setifolium",
+  "request_url": "https://services.itis.gov/?q=nameWOInd%3A%22Rytidosperma+setifolium%22+AND+kingdom%3APlantae&rows=100&wt=json&fl=tsn%2CnameWOInd%2Cusage%2Crank%2Ckingdom%2CtaxonAuthor%2CacceptedTSN%2CunacceptReason%2CtaxonCompleteness%2CupdateDate",
+  "response": {
+    "responseHeader": {
+      "status": 0,
+      "QTime": 0,
+      "params": {
+        "q": "nameWOInd:\"Rytidosperma setifolium\" AND kingdom:Plantae",
+        "fl": "tsn,nameWOInd,usage,rank,kingdom,taxonAuthor,acceptedTSN,unacceptReason,taxonCompleteness,updateDate",
+        "rows": "100",
+        "wt": "json"
+      }
+    },
+    "response": {
+      "numFound": 1,
+      "start": 0,
+      "numFoundExact": true,
+      "docs": [
+        {
+          "tsn": "797274",
+          "nameWOInd": "Rytidosperma setifolium",
+          "usage": "accepted",
+          "taxonAuthor": "(Hook. f.) Connor & Edgar",
+          "kingdom": "Plantae",
+          "rank": "Species",
+          "updateDate": "2010-11-30 00:00:00"
+        }
+      ]
+    }
+  },
+  "resolved_accepted_tsns": [],
+  "result": {
+    "itis_query_date": "2026-11-25",
+    "itis_query_name": "Rytidosperma setifolium",
+    "itis_status": "exact_accepted_name",
+    "itis_exact_record_count": 1,
+    "itis_exact_records": "797274 Rytidosperma setifolium (Hook. f.) Connor & Edgar",
+    "itis_matched_tsns": "797274",
+    "itis_accepted_tsns": "797274",
+    "itis_accepted_names": "Rytidosperma setifolium",
+    "itis_accepted_records": "797274 Rytidosperma setifolium (Hook. f.) Connor & Edgar",
+    "itis_search_url": "https://services.itis.gov/?q=nameWOInd%3A%22Rytidosperma+setifolium%22+AND+kingdom%3APlantae&rows=100&wt=json&fl=tsn%2CnameWOInd%2Cusage%2Crank%2Ckingdom%2CtaxonAuthor%2CacceptedTSN%2CunacceptReason%2CtaxonCompleteness%2CupdateDate",
+    "itis_note": "Source taxonomy and study labels retained."
+  }
+}

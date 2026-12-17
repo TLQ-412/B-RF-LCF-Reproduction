@@ -1,0 +1,22 @@
+{
+  "initial_exact_date": "2026-11-25",
+  "initial_names": 49,
+  "followup": {
+    "query_date": "2026-12-07",
+    "number_of_roster_names": 49,
+    "queried_names": 986,
+    "successful_names": 986,
+    "failed_names": [],
+    "raw_hit_count": 19
+  },
+  "outcomes": {
+    "No verified TSN": 32,
+    "Exact model name": 9,
+    "Excluded candidate": 6,
+    "Verified synonym": 2
+  },
+  "verified_species_TSNs": 11,
+  "unverified": 38,
+  "roster_changed": false,
+  "notes": "Blank TSN means no verified species-rank assignment in these searches. See ITIS_evidence.json and Table S20."
+}

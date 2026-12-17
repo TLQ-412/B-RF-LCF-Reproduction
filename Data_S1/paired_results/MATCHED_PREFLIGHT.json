@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "9f96538e434cfff67a5c45746d0a62abc1b2c822e61b23e50fbc6d4085f34f56",
+  "species": 49,
+  "outer_folds": 245,
+  "matched_evaluation_rows": 110924,
+  "original_evaluation_rows": 110924,
+  "dropped_presences": 0,
+  "dropped_background_rows": 0,
+  "refit_worldclim_cases": 0,
+  "pilot_taxa": [
+    "Huperzia australiana",
+    "Asplenium hookerianum",
+    "Carmichaelia australis"
+  ],
+  "pilot_folds": [
+    0,
+    1
+  ]
+}

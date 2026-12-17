@@ -1,0 +1,37 @@
+{
+  "query_date": "2026-11-25",
+  "query_name": "Podocarpus laetus",
+  "request_url": "https://services.itis.gov/?q=nameWOInd%3A%22Podocarpus+laetus%22+AND+kingdom%3APlantae&rows=100&wt=json&fl=tsn%2CnameWOInd%2Cusage%2Crank%2Ckingdom%2CtaxonAuthor%2CacceptedTSN%2CunacceptReason%2CtaxonCompleteness%2CupdateDate",
+  "response": {
+    "responseHeader": {
+      "status": 0,
+      "QTime": 0,
+      "params": {
+        "q": "nameWOInd:\"Podocarpus laetus\" AND kingdom:Plantae",
+        "fl": "tsn,nameWOInd,usage,rank,kingdom,taxonAuthor,acceptedTSN,unacceptReason,taxonCompleteness,updateDate",
+        "rows": "100",
+        "wt": "json"
+      }
+    },
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "numFoundExact": true,
+      "docs": []
+    }
+  },
+  "resolved_accepted_tsns": [],
+  "result": {
+    "itis_query_date": "2026-11-25",
+    "itis_query_name": "Podocarpus laetus",
+    "itis_status": "no_exact_species_name_in_query",
+    "itis_exact_record_count": 0,
+    "itis_exact_records": "",
+    "itis_matched_tsns": "",
+    "itis_accepted_tsns": "",
+    "itis_accepted_names": "",
+    "itis_accepted_records": "",
+    "itis_search_url": "https://services.itis.gov/?q=nameWOInd%3A%22Podocarpus+laetus%22+AND+kingdom%3APlantae&rows=100&wt=json&fl=tsn%2CnameWOInd%2Cusage%2Crank%2Ckingdom%2CtaxonAuthor%2CacceptedTSN%2CunacceptReason%2CtaxonCompleteness%2CupdateDate",
+    "itis_note": "The exact modelling binomial returned no species-rank Plantae record from ITIS."
+  }
+}

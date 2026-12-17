@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETE",
+  "matched_presences": 10084,
+  "matched_background_rows": 100840,
+  "matched_rows": 110924,
+  "species": 49,
+  "outer_folds_per_species": 5,
+  "model_product_fold_metrics": 980,
+  "analysis_unit": "Species; equal weight across the 5 folds within each species",
+  "resampling": {
+    "method": "paired percentile bootstrap over species",
+    "n_draws": 5000,
+    "seed": 142
+  },
+  "main_quantity": "CHELSA Full minus RF AP gain less WorldClim Full minus RF AP gain",
+  "rank_metrics_only": true,
+  "periods": {
+    "WorldClim": "1970–2000",
+    "CHELSA": "1981–2010"
+  },
+  "effects": {
+    "AP": {
+      "WorldClim": {
+        "Full_macro_mean": 0.295763924955916,
+        "RF_macro_mean": 0.2826388013213613,
+        "mean": 0.013125123634554675,
+        "ci95_low": 0.010479576086392267,
+        "ci95_high": 0.015794045176602718,
+        "n_species": 49,
+        "n_positive": 48,
+        "n_negative": 1,
+        "n_zero": 0
+      },
+      "CHELSA": {
+        "Full_macro_mean": 0.30053043923266276,
+        "RF_macro_mean": 0.2838012821609724,
+        "mean": 0.0167291570716904,
+        "ci95_low": 0.013309154632852128,
+        "ci95_high": 0.02015820525224859,
+        "n_species": 49,
+        "n_positive": 47,
+        "n_negative": 2,
+        "n_zero": 0
+      },
+      "CHELSA_minus_WorldClim_gain": {
+        "mean": 0.0036040334371357247,
+        "ci95_low": -0.0011465443088273467,
+        "ci95_high": 0.007734349589205998,
+        "n_species": 49,
+        "n_positive": 33,
+        "n_negative": 16,
+        "n_zero": 0
+      }
+    },
+    "ROC_AUC": {
+      "WorldClim": {
+        "Full_macro_mean": 0.7971260475006844,
+        "RF_macro_mean": 0.7833431411841238,
+        "mean": 0.013782906316560622,
+        "ci95_low": 0.01165242184037821,
+        "ci95_high": 0.015867491469045442,
+        "n_species": 49,
+        "n_positive": 48,
+        "n_negative": 1,
+        "n_zero": 0
+      },
+      "CHELSA": {
+        "Full_macro_mean": 0.799274861809598,
+        "RF_macro_mean": 0.7849129816108705,
+        "mean": 0.014361880198727417,
+        "ci95_low": 0.011756875607816865,
+        "ci95_high": 0.016961146688320477,
+        "n_species": 49,
+        "n_positive": 46,
+        "n_negative": 3,
+        "n_zero": 0
+      },
+      "CHELSA_minus_WorldClim_gain": {
+        "mean": 0.0005789738821667939,
+        "ci95_low": -0.0022351025111850614,
+        "ci95_high": 0.003436629180255111,
+        "n_species": 49,
+        "n_positive": 30,
+        "n_negative": 19,
+        "n_zero": 0
+      }
+    }
+  },
+  "new_cases_used_in_comparison": {
+    "WorldClim": 0,
+    "CHELSA": 245
+  },
+  "neural_fit_accounted_seconds": 20627.948783900123,
+  "full_queue": {
+    "status": "COMPLETE",
+    "expected_cases": 246,
+    "completed_cases": 246,
+    "workers": 4,
+    "elapsed_seconds": 6288.515000000014,
+    "case_median_seconds": 93.71850000000268
+  }
+}

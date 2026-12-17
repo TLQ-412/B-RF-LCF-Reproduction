@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "predictions": 110924,
+  "presences": 10084,
+  "fold_model_metrics": 980,
+  "new_chelsa_fits": 735,
+  "epochs_per_fit": 60,
+  "max_manual_AP_error": 2.220446049250313e-16,
+  "max_manual_AUC_error": 2.220446049250313e-16,
+  "max_worldclim_vs_paper_error": 2.220446049250313e-16,
+  "max_independent_bootstrap_error": 3.469446951953614e-17,
+  "shared_grid_cells": 416993,
+  "max_geotiff_difference_identity_error": 5.960464477539063e-08,
+  "map_png": {
+    "pixels": [
+      4800,
+      2460
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ]
+  },
+  "results_sha256": {
+    "fold_metrics.csv": "d415d19484df612918ee1ab9953f616151852322bae057c9bb703541f0ebcb2a",
+    "species_paired_results.csv": "0bc80ab5eaf13b77f8783021c1761cbf23513164ab9a3a1c2091680a1af34bfc",
+    "paired_effects.csv": "1812755cb72aa5f8a7a1f95df87cf199fc91709228cb8670d4ecc6ee6cdd9ae3",
+    "paired_outer_predictions.csv.gz": "b969e31fcc222e0d64badf2aea46c47a5d7645f92d15f85cc0799e89c5cd55d3",
+    "CHELSA_SENSITIVITY.json": "bc65b9e3108a643a11ebde58f954e600fd18ee8ba9f6c18802193198e04b5795"
+  }
+}
