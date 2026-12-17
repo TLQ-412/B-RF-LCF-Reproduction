@@ -4,6 +4,15 @@ We compared a random forest (RF) with a model that combines its predictions with
 
 [Example predictions](Data_S1/example_fold/point_to_prediction.csv) · [Data guide](Data_S1/START_HERE.md) · [Supplementary tables](tables/TABLE_INDEX.csv) · [Licenses and attribution](LICENSES.md)
 
+## Supplementary materials and study data
+
+* [Supplementary Information (PDF)](supplementary/Supplementary_Information.pdf) includes the species register, metric definitions, Figure S1 and a worked example.
+* [Table index](tables/TABLE_INDEX.csv) · [Tables S1–S23 as individual CSV files](tables/) · [All 23 tables and the index (ZIP)](supplementary/Supplementary_Tables_S1-S23.zip)
+* [Figure S1 (PDF)](Data_S1/maps/Figure_S1.pdf) · [Mapped predictions (GeoTIFF)](Data_S1/maps/paired_suitability_WGS84.tif)
+* **Data S1** comprises the data, code and documentation in this repository. Use **Code → Download ZIP** to obtain the complete package. Start with [START_HERE.md](START_HERE.md).
+
+The data needed to reproduce the analyses are available free of charge for academic use. This repository provides the study records, survey inputs, CHELSA values, spatial folds and predictions. The software retrieves WorldClim grids directly from the provider and creates the full input table on your computer. See [data use and attribution](LICENSES.md) before sharing or adapting the data.
+
 ## Quick training check for peer review
 
 Download **Code → Download ZIP** and extract the entire folder. Leave the numbered archives inside `inputs/` intact. All commands below run from the folder containing `rapid.py`. The programs retrieve the climate grids from WorldClim and build the input tables on your computer. No login is needed to run the extracted files.

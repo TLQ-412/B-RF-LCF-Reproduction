@@ -1,5 +1,11 @@
 # Licenses and attribution
 
+## What can I download and reuse?
+
+**Academic access is free.** Download the repository for the study records, survey inputs, regional CHELSA layers, analysis code, model results and supplementary materials. Run `Review_WorldClim.cmd` or `python review.py inputs` to obtain the original WorldClim grids from the provider and reconstruct the model table locally.
+
+**To reuse the materials**, credit the original data providers and retain record identifiers and license notices where required. The forest survey data are for noncommercial use with attribution. Ask WorldClim for permission before redistributing its data. You may modify and share the authors' software if you keep the MIT license and copyright notice. The table below links to each source's terms.
+
 ## Research code
 
 The authors release their software and its accompanying software documentation under the [MIT License](LICENSE_CODE_MIT.txt). Include the copyright and permission notices in copies or substantial portions of the software. The second [copy of the notice](Data_S1/sources/LICENSE_CODE_MIT.txt) accompanies Data S1.
